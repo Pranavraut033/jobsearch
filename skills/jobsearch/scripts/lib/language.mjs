@@ -6,6 +6,8 @@
 //   german_level       explicit CEFR code found next to "German" (A1..C2) or null
 //   other_languages    other languages the ad seems to require (French, Dutch, ...)
 //   evidence           the sentence the decision rests on
+//   confidence         high | low (low: short text, German ad without a level, unclear wording)
+//   working_language   english | german | null when the ad says which language the team works in
 
 export const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const rank = (c) => CEFR.indexOf(String(c).toUpperCase()) + 1;
@@ -85,9 +87,17 @@ function levelOf(seg) {
 
 const SEVERITY = { none: 0, bonus: 1, basic: 2, working: 3, required_unspecified: 4, strong: 5 };
 
+const WORK_EN = /(working language (?:is|will be) english|english (?:is )?(?:our |the )?(?:working|company|corporate|office|team) language|english[- ]speaking (?:team|environment|workplace|company)|(?:team|company) (?:communicat\w+|works?) (?:is |in )?english|we speak english|arbeitssprache (?:ist )?englisch|no german (?:is )?(?:required|needed)|german (?:is )?not (?:required|needed))/i;
+const WORK_DE = /(working language (?:is|will be) german|arbeitssprache (?:ist )?deutsch|(?:team|unternehmens)sprache (?:ist )?deutsch)/i;
+export function workingLanguage(text) {
+  if (WORK_EN.test(text)) return 'english';
+  if (WORK_DE.test(text)) return 'german';
+  return null;
+}
+
 export function analyzeLanguage(raw) {
   const text = toPlain(raw);
-  if (text.length < 80) return { posting_language: 'unknown', german_need: 'unknown', german_level: null, other_languages: [], evidence: null };
+  if (text.length < 80) return { posting_language: 'unknown', german_need: 'unknown', german_level: null, other_languages: [], evidence: null, confidence: 'low', working_language: null };
   const posting_language = detectLanguage(text);
   const segs = segments(text);
   let best = { need: 'none', cefr: null, evidence: null };
@@ -115,7 +125,8 @@ export function analyzeLanguage(raw) {
   if (german_need === 'none' && posting_language === 'de') german_need = 'ad_in_german';
   if (german_need === 'none' && marketMention) evidence = `German market mentioned: ${marketMention}`;
   if (evidence && evidence.length > 220) evidence = `${evidence.slice(0, 217)}...`;
-  return { posting_language, german_need, german_level: best.cefr, other_languages: [...other], evidence };
+  const high = ['strong', 'working', 'basic', 'bonus'].includes(german_need) || (german_need === 'none' && text.length >= 600 && posting_language === 'en' && !marketMention);
+  return { posting_language, german_need, german_level: best.cefr, other_languages: [...other], evidence, confidence: high ? 'high' : 'low', working_language: workingLanguage(text) };
 }
 
 // How well does a posting fit someone with `myLevel` German (A1..C2)?  Labels only, never a reason to hide a job.

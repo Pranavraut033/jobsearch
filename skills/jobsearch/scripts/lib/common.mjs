@@ -2,6 +2,9 @@
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { toPlain } from './language.mjs';
+import { compileQuery, fold as qfold } from './query.mjs';
+import { seniorityFromTitle } from './seniority.mjs';
 
 export const UA = 'jobsearch-plugin/1.0 (personal job search script)';
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -14,7 +17,11 @@ export const FIELDS = [
   'url', 'source', 'checked_at', 'also_on',
 ];
 // Added when --my-german is used.
-export const LANG_FIELDS = ['language_fit', 'german_need', 'german_level', 'other_languages', 'posting_language', 'language_evidence'];
+export const LANG_FIELDS = ['language_fit', 'german_need', 'german_level', 'language_confidence', 'working_language', 'other_languages', 'posting_language', 'language_evidence'];
+export const DETAIL_FIELDS = ['summary', 'work_auth_note', 'years_required'];
+export const VERIFY_FIELDS = ['open_status', 'verified_at'];
+export const STATE_FIELDS = ['first_seen', 'is_new'];
+export const RESOLVE_FIELDS = ['final_url', 'final_kind', 'match'];
 export const makeJob = (p) => ({ ...Object.fromEntries(FIELDS.map((f) => [f, null])), checked_at: today(), ...p });
 
 // Lower number = more authoritative source. Used to pick which duplicate to keep.
@@ -28,18 +35,27 @@ const fold = (s) => String(s ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').to
 // and counted in `unknown` so the caller can say so.
 export function applyFilters(jobs, f) {
   if (f.since && !SINCE_DAYS[f.since]) throw new Error('--since must be one of 24h, 3d, 7d, 30d');
-  const terms = fold(f.q).split(/\s+/).filter(Boolean);
+  const include = compileQuery(f.q, { expand: f.expand });
+  const exclude = compileQuery(f.exclude);
+  const levels = f.level ? String(f.level).split(',').map((x) => x.trim().toLowerCase()).filter(Boolean) : null;
   const locWant = f.location && f.location !== 'remote' ? fold(f.location).replace(/-/g, ' ') : null;
   const wantRemote = Boolean(f.remote || f.location === 'remote');
   const cc = f.country?.toUpperCase();
   const countryName = cc ? fold(new Intl.DisplayNames('en', { type: 'region' }).of(cc)) : null;
   const cutoff = f.since ? Date.now() - SINCE_DAYS[f.since] * 86400000 : null;
-  const unknown = { country: 0, type: 0, posted: 0 };
+  const unknown = { country: 0, type: 0, posted: 0, level: 0 };
   const kept = [];
   for (const j of jobs) {
     if (j._prefiltered) { kept.push(j); continue; } // the source already applied these filters server-side
-    const hay = fold(j._text ?? `${j.title ?? ''} ${j.department ?? ''}`);
-    if (!j._skipQ && terms.some((t) => !hay.includes(t))) continue; // _skipQ: source searched the full text server-side
+    const base = j._text ?? `${j.title ?? ''} ${j.department ?? ''}`;
+    const hay = qfold(f.in === 'text' && j._desc ? `${base} ${toPlain(j._desc)}` : base);
+    if (!j._skipQ && !include.match(hay)) continue; // _skipQ: source searched the full text server-side
+    if (!exclude.empty && exclude.match(hay)) continue;
+    j.seniority ??= seniorityFromTitle(j.title);
+    if (levels) {
+      if (j.seniority && !levels.includes(String(j.seniority).toLowerCase().replace(/[- ]/g, '_'))) continue;
+      if (!j.seniority) unknown.level += 1;
+    }
     if (wantRemote && !j.remote) continue;
     const loc = fold(j._loc ?? j.location).replace(/-/g, ' ');
     if (locWant && loc && !loc.includes(locWant)) continue;
