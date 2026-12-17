@@ -21,6 +21,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { adapterFor } from './sources/ats.mjs';
+import { loadCompanies } from './sources/employers.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 
@@ -89,7 +90,7 @@ async function main() {
   const { values: v } = parseArgs({
     options: {
       in: { type: 'string' },
-      companies: { type: 'string', default: path.join(HERE, '..', 'data', 'companies.berlin.json') },
+      companies: { type: 'string', default: path.join(HERE, '..', 'data') },
       merge: { type: 'string' },
       out: { type: 'string' },
       help: { type: 'boolean', short: 'h' },
@@ -133,13 +134,13 @@ async function main() {
   // ---- board-match mode ----
   const boardsBySlug = new Map();
   const nameKey = (n) => companyTokens(n).join(' ');
-  if (existsSync(v.companies)) {
-    for (const c of JSON.parse(readFileSync(v.companies, 'utf8')).companies) {
+  try {
+    for (const c of loadCompanies(v.companies)) {
       if (!c.board || !adapterFor(c.ats)) continue;
       if (c.slug) boardsBySlug.set(c.slug, c);
       if (nameKey(c.name)) boardsBySlug.set(`name:${nameKey(c.name)}`, c);
     }
-  } else console.error(`[resolve] ${v.companies} not found: board matching skipped.`);
+  } catch (e) { console.error(`[resolve] ${e.message}: board matching skipped.`); }
   const boardCache = new Map();
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const stats = { already_direct: 0, matched_on_board: 0, todo: 0 };

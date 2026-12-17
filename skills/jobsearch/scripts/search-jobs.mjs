@@ -2,7 +2,7 @@
 // Search job postings across sources and write one de-duplicated JSON + CSV.
 //
 //   PRIMARY    ats        employers' own public boards (Ashby, Greenhouse, Lever, Recruitee, Workable,
-//                         SmartRecruiters, Personio) from a companies file
+//                         SmartRecruiters, Personio, Teamtailor, Breezy, Join) from companies files
 //              arbeitnow  Arbeitnow job board (Germany), free public API
 //              remotive   Remotive (remote jobs only), free public API, cached 6 h
 //   SECONDARY  eurojobs   eurojobs.ai via the Lightpanda browser or its API (opt-in)
@@ -14,12 +14,16 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { applyFilters, dedupe, DETAIL_FIELDS, FIELDS, LANG_FIELDS, SINCE_DAYS, today, writeOutputs } from './lib/common.mjs';
+import { applyFilters, dedupe, DETAIL_FIELDS, FIELDS, LANG_FIELDS, RESOLVE_FIELDS, SINCE_DAYS, STATE_FIELDS, today, VERIFY_FIELDS, writeOutputs } from './lib/common.mjs';
+import { writeDigest } from './lib/digest.mjs';
 import { enrichJob, loadMissingDescriptions } from './lib/enrich.mjs';
 import { CEFR, FIT_ORDER } from './lib/language.mjs';
+import { resolveOnBoards } from './lib/resolve.mjs';
+import { applyState, isSkipped, loadSeen, loadSkipUrls, saveSeen, seenPath } from './lib/state.mjs';
+import { verifyJobs } from './lib/verify.mjs';
 import { fetchArbeitnow } from './sources/arbeitnow.mjs';
 import { SUPPORTED } from './sources/ats.mjs';
-import { fetchEmployers } from './sources/employers.mjs';
+import { fetchEmployers, loadCompanies } from './sources/employers.mjs';
 import { fetchEurojobs } from './sources/eurojobs.mjs';
 import { fetchRemotive } from './sources/remotive.mjs';
 
@@ -66,12 +70,23 @@ Language (labels every job, never hides one unless you ask with --language-fit)
                         (Greenhouse/Workable boards send full text, SmartRecruiters one request per job).
   --language-fit <list> keep only these labels, e.g. fits,stretch,check  (check = the ad does not say, so it is kept)
 
+Checks, memory, links
+  --verify              check each listed job is still open (adds open_status, verified_at; employer boards
+                        count as open when read in this run). Nothing is dropped unless --hide-closed.
+  --hide-closed         with --verify: leave out jobs found closed
+  --name <search>       remember this search: adds first_seen / is_new (stored in ~/.cache/jobsearch)
+  --only-new            with --name: only jobs this search has not shown before
+  --skip-urls <file>    leave out jobs whose URL appears in this file (text, CSV or JSON; e.g. jobs you already track)
+  --resolve             for job-board rows, find the employer's own posting on a known board (final_url, final_kind, match)
+
 eurojobs only
   --eurojobs-mode <browser|api>   browser = Lightpanda, first 50 results. api = more, 1 request / 15 s
   --english --visa --salary --relocation --role <r> --level <l> --skill <s>
   --lightpanda <path> --port <n> --delay <sec>
 
 Output
+  --format <list>       json, csv, md, html, pdf (default json,csv). md/html/pdf = readable digest grouped by
+                        language fit or source. pdf needs Chrome, Chromium or Edge (CHROME_PATH to point at one).
   --out <dir>           output folder (default ./out in the current directory)
   -h, --help
 `;
@@ -85,7 +100,8 @@ const { values: v } = parseArgs({
     'arbeitnow-pages': { type: 'string', default: '5' }, 'no-cache': { type: 'boolean' },
     'eurojobs-mode': { type: 'string' }, english: { type: 'boolean' }, visa: { type: 'boolean' }, salary: { type: 'boolean' },
     relocation: { type: 'boolean' }, role: { type: 'string' }, level: { type: 'string' }, skill: { type: 'string', multiple: true },
-    exclude: { type: 'string' }, expand: { type: 'boolean' }, in: { type: 'string' }, level: { type: 'string' }, summary: { type: 'boolean' },
+    exclude: { type: 'string' }, expand: { type: 'boolean' }, in: { type: 'string' }, summary: { type: 'boolean' },
+    verify: { type: 'boolean' }, 'hide-closed': { type: 'boolean' }, name: { type: 'string' }, 'only-new': { type: 'boolean' }, 'skip-urls': { type: 'string' }, resolve: { type: 'boolean' }, format: { type: 'string' },
     'my-german': { type: 'string' }, 'language-fit': { type: 'string' },
     lightpanda: { type: 'string' }, port: { type: 'string', default: '9222' }, delay: { type: 'string', default: '15' },
     out: { type: 'string', default: path.join(process.cwd(), 'out') },
@@ -112,6 +128,13 @@ if (fitKeep && !myGerman) die('--language-fit needs --my-german');
 if (fitKeep?.some((f) => !(f in FIT_ORDER))) die(`--language-fit labels: ${Object.keys(FIT_ORDER).join(', ')}`);
 
 if (v.in && !['title', 'text'].includes(v.in)) die('--in must be title or text');
+if (v['only-new'] && !v.name) die('--only-new needs --name <search>');
+if (v['hide-closed'] && !v.verify) die('--hide-closed needs --verify');
+const formats = (v.format ?? 'json,csv').split(',').map((x) => x.trim().toLowerCase()).filter(Boolean);
+const badFmt = formats.filter((f) => !['json', 'csv', 'md', 'html', 'pdf'].includes(f));
+if (badFmt.length || !formats.length) die('--format: choose from json, csv, md, html, pdf');
+let skipUrls = null;
+try { skipUrls = v['skip-urls'] ? loadSkipUrls(v['skip-urls']) : null; } catch (e) { die(e.message); }
 const needText = Boolean(myGerman || v.summary || v.in === 'text');
 const base = { q: v.q, exclude: v.exclude, expand: v.expand, in: v.in, level: v.level, location: v.location, country: v.country, remote: v.remote, type: v.type, since: v.since };
 if (v.expand && v.q) {
@@ -163,9 +186,34 @@ if (myGerman) {
   if (fitKeep) unique = unique.filter((j) => fitKeep.includes(j.language_fit));
   unique.sort((a, b) => FIT_ORDER[a.language_fit] - FIT_ORDER[b.language_fit] || (Date.parse(b.posted) || 0) - (Date.parse(a.posted) || 0));
 }
+const dropped = { skip_urls: 0, not_new: 0, closed: 0 };
+if (skipUrls) { const n = unique.length; unique = unique.filter((j) => !isSkipped(j, skipUrls)); dropped.skip_urls = n - unique.length; }
+const seen = v.name ? loadSeen(v.name) : null;
+if (seen) {
+  applyState(unique, seen);
+  if (v['only-new']) { const n = unique.length; unique = unique.filter((j) => j.is_new); dropped.not_new = n - unique.length; }
+}
 unique = unique.slice(0, limit);
+let resolveStats = null;
+if (v.resolve && unique.length) {
+  let companies = [];
+  try { companies = loadCompanies(v.companies); } catch (e) { warnings.push(`--resolve: ${e.message}`); }
+  console.error('[resolve] matching job-board rows against employer boards');
+  resolveStats = await resolveOnBoards(unique, companies, { noCache: v['no-cache'] });
+}
+let verifyCounts = null;
+if (v.verify && unique.length) {
+  console.error(`[verify] checking ${unique.length} postings`);
+  verifyCounts = await verifyJobs(unique);
+  if (v['hide-closed']) { const n = unique.length; unique = unique.filter((j) => j.open_status !== 'closed'); dropped.closed = n - unique.length; }
+}
 if (warnings.length) console.error(`[warn] ${warnings.length} issues, e.g.:\n  ${warnings.slice(0, 5).join('\n  ')}`);
-if (!unique.length) { console.log('0 jobs match this search (nothing written). Try fewer filters or more sources.'); process.exit(0); }
+if (!unique.length) {
+  const why = Object.entries(dropped).filter(([, n]) => n).map(([k, n]) => `${k.replace('_', ' ')} ${n}`).join(', ');
+  console.log(`0 jobs to show${why ? ` (left out: ${why})` : ''}. ${why ? '' : 'Try fewer filters or more sources.'}`);
+  if (seen && !v['only-new']) saveSeen(v.name, seen, unique);
+  process.exit(0);
+}
 
 const meta = {
   checked_at: today(),
@@ -174,13 +222,26 @@ const meta = {
   attribution: chosen.filter((s) => ATTRIBUTION[s]).map((s) => ATTRIBUTION[s]),
   kept_with_unknown: unknownTotal,
   count: unique.length,
+  ...(v.verify ? { verify: { counts: verifyCounts, note: 'Employer boards: listed on the board when read in this run. Other rows: one request to the posting page; unknown = could not tell.' } } : {}),
+  ...(resolveStats ? { resolve: resolveStats } : {}),
+  ...(v.name ? { search_name: v.name, new_count: unique.filter((j) => j.is_new).length } : {}),
+  ...(Object.values(dropped).some(Boolean) ? { left_out: dropped } : {}),
   ...(myGerman ? { my_german: myGerman, language_fit_counts_before_limit: fitCounts, language_fit_filter: fitKeep ?? null, language_note: 'fits = nothing asked, a bonus, or a level at or below yours; stretch = one CEFR step above; no = two or more steps above; check = the ad does not say (German-language ad, "German and English", no text, another language needed). Read the posting to confirm.' } : {}),
   note: 'Listings may have closed since checked_at. Confirm each job is still open before applying.',
 };
-const out = writeOutputs(v.out, chosen.join('+'), meta, unique, [...FIELDS, ...(v.summary || myGerman ? DETAIL_FIELDS : []), ...(myGerman ? LANG_FIELDS : [])]);
+const fields = [...FIELDS, ...(v.summary || myGerman ? DETAIL_FIELDS : []), ...(myGerman ? LANG_FIELDS : []), ...(v.verify ? VERIFY_FIELDS : []), ...(v.name ? STATE_FIELDS : []), ...(v.resolve ? RESOLVE_FIELDS : [])];
+const out = writeOutputs(v.out, chosen.join('+'), meta, unique, fields, { json: formats.includes('json'), csv: formats.includes('csv') });
+if (seen) saveSeen(v.name, seen, unique);
 const bySrc = Object.entries(unique.reduce((a, j) => ({ ...a, [j.source.split(':')[0]]: (a[j.source.split(':')[0]] ?? 0) + 1 }), {})).map(([k, n]) => `${k} ${n}`).join(', ');
 console.log(`${unique.length} jobs (${bySrc})`);
-console.log(`${out}.json\n${out}.csv`);
+const written = [...(formats.includes('json') ? [`${out}.json`] : []), ...(formats.includes('csv') ? [`${out}.csv`] : [])];
+const digest = writeDigest(out, unique, meta, formats);
+console.log([...written, ...digest.files].join('\n'));
+if (digest.notice) console.log(`notice: ${digest.notice}`);
+if (verifyCounts) console.log(`open check: open ${verifyCounts.open}, closed ${verifyCounts.closed}, unknown ${verifyCounts.unknown}${dropped.closed ? ` (${dropped.closed} closed left out)` : ''}`);
+if (resolveStats) console.log(`own posting page: ${resolveStats.already_direct} already direct, ${resolveStats.matched_on_board} matched on an employer board, ${resolveStats.unresolved} not found offline`);
+if (seen) console.log(`search "${v.name}": ${meta.new_count} new of ${unique.length} shown (memory: ${seenPath(v.name)})`);
+if (dropped.skip_urls) console.log(`left out: ${dropped.skip_urls} already in --skip-urls`);
 if (fitCounts) console.log(`German ${myGerman}: fits ${fitCounts.fits}, stretch ${fitCounts.stretch}, check ${fitCounts.check} (ad does not say), no ${fitCounts.no}${fitKeep ? `; kept only ${fitKeep.join(',')}` : '; nothing hidden'}`);
 if (Object.values(unknownTotal).some(Boolean)) console.log(`kept despite unknown data: country ${unknownTotal.country}, type ${unknownTotal.type}, date ${unknownTotal.posted}${v.level ? `, seniority ${unknownTotal.level}` : ''} (rows with empty cells)`);
 if (failures.length) console.log(`sources that failed: ${failures.join(' | ')}`);

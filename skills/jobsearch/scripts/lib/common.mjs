@@ -123,12 +123,12 @@ const csvCell = (x) => {
   const s = String(x);
   return /[",\n\r]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
 };
-export function writeOutputs(dir, label, meta, jobs, fields = FIELDS) {
+export function writeOutputs(dir, label, meta, jobs, fields = FIELDS, { json = true, csv = true } = {}) {
   mkdirSync(dir, { recursive: true });
   const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
   const base = path.join(dir, `jobs-${stamp}-${label}`);
   const rows = jobs.map((j) => Object.fromEntries(fields.map((f) => [f, j[f] ?? null])));
-  writeFileSync(`${base}.json`, `${JSON.stringify({ meta, jobs: rows }, null, 2)}\n`);
-  writeFileSync(`${base}.csv`, `${[fields.join(','), ...rows.map((r) => fields.map((f) => csvCell(r[f])).join(','))].join('\n')}\n`);
+  if (json) writeFileSync(`${base}.json`, `${JSON.stringify({ meta, jobs: rows }, null, 2)}\n`);
+  if (csv) writeFileSync(`${base}.csv`, `${[fields.join(','), ...rows.map((r) => fields.map((f) => csvCell(r[f])).join(','))].join('\n')}\n`);
   return base;
 }
