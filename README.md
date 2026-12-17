@@ -29,7 +29,7 @@ node skills/eurojobs/scripts/fetch-jobs.mjs --ats skills/eurojobs/data/companies
 node skills/eurojobs/scripts/resolve-links.mjs --in out/jobs-....json
 ```
 
-Tests: `node --test skills/eurojobs/scripts/`
+Tests: `node --test skills/eurojobs/scripts/resolve-links.test.mjs`
 
 ## Be a good citizen
 - eurojobs.ai's robots.txt disallows `?page=`, `?sort=`, `?since=`, `/apply/` and others. The scripts never request them. Pulls above 50 results use its public API at about one request per 15 seconds, as its docs ask.
