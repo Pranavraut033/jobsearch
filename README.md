@@ -6,7 +6,7 @@ Search job postings from reputable sources and find each job's final posting pag
 |---|---|---|
 | 1 | **Employers' own boards**: Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio | Direct links. Bundled list of about 280 Berlin employers; add your own with one command. |
 | 2 | **Arbeitnow** | German job board, free public API. |
-| 3 | **Remotive** | Remote jobs, free public API (cached; it allows about 4 calls a day). |
+| 3 | **Remotive** | Remote jobs, free public API (cached; about 4 calls a day). Its public feed is a small sample (about 12 jobs) and ignores search, so `--q` is applied locally. |
 | 4 | eurojobs.ai | Optional secondary aggregator (`--source eurojobs`), via the [Lightpanda](https://github.com/lightpanda-io/browser) headless browser or its API. |
 
 Indeed, LinkedIn, StepStone and Xing have no public API and forbid scraping, so they are never scraped. The agent can still find them through its own web search when resolving a job's final page.

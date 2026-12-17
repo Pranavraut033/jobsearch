@@ -53,6 +53,8 @@ test('mapRemotive maps type and keeps jobs remote', () => {
   const j = mapRemotive({ id: 7, title: 'T', company_name: 'C', job_type: 'part_time', publication_date: '2026-12-11T10:00:00', candidate_required_location: 'Worldwide', url: 'https://remotive.com/x' });
   assert.equal(j.employment_type, 'part_time');
   assert.equal(j.remote, true);
+  assert.notEqual(j._skipQ, true); // the API ignores search, so --q must be applied locally
+  assert.equal(applyFilters([j], { q: 'rust' }).kept.length, 0);
 });
 
 test('detectBoard recognises the supported careers URLs', () => {

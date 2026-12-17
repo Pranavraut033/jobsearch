@@ -12,7 +12,7 @@ Scripts live in `scripts/` next to this file (use the "Base directory for this s
 |---|---|---|
 | 1 | `ats` | Employers' own public boards, from a companies file. Direct links, most authoritative. Bundled: `data/companies.berlin.json` (about 280 Berlin employers). |
 | 2 | `arbeitnow` | Arbeitnow job board (Germany), free public API, newest first. |
-| 3 | `remotive` | Remote jobs only; its API allows about 4 calls a day, so results are cached for 6 h. Added by `--remote`. |
+| 3 | `remotive` | Remote jobs only; its API allows about 4 calls a day, so results are cached for 6 h. Added by `--remote`. The public feed is only a small sample (about 12 jobs, checked 2026-12-17) and ignores search; `--q` is applied locally. |
 | 4 | `eurojobs` | eurojobs.ai, an aggregator. Secondary, opt-in with `--source eurojobs`. |
 
 Indeed, LinkedIn, StepStone and Xing have no public API and forbid scraping: never scrape them. Use web search for them (see below).
