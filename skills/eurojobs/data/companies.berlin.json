@@ -1,0 +1,4665 @@
+{
+  "seeded_from": "https://eurojobs.ai",
+  "location": "berlin",
+  "checked_at": "2026-12-17",
+  "companies": [
+    {
+      "name": "1KOMMA5°",
+      "slug": "1komma5",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 34
+    },
+    {
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "ats": "Ashby",
+      "board": "clickhouse",
+      "region": null,
+      "open_jobs": 208,
+      "eurojobs_berlin_jobs": 32
+    },
+    {
+      "name": "Zalando",
+      "slug": "zalando",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 32
+    },
+    {
+      "name": "zollsoft GmbH",
+      "slug": "zollsoft-gmbh",
+      "ats": "Personio",
+      "board": "zollsoft",
+      "region": null,
+      "open_jobs": 66,
+      "eurojobs_berlin_jobs": 28,
+      "host": "zollsoft.jobs.personio.de"
+    },
+    {
+      "name": "STARK",
+      "slug": "stark",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 24
+    },
+    {
+      "name": "Air Apps",
+      "slug": "air-apps",
+      "ats": "Ashby",
+      "board": "airapps",
+      "region": null,
+      "open_jobs": 101,
+      "eurojobs_berlin_jobs": 23
+    },
+    {
+      "name": "BearingPoint Germany",
+      "slug": "bearingpoint-germany",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 22
+    },
+    {
+      "name": "Capgemini Invent",
+      "slug": "capgemini-invent",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 22
+    },
+    {
+      "name": "Scalable GmbH",
+      "slug": "scalable-gmbh",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 21
+    },
+    {
+      "name": "Doctolib",
+      "slug": "doctolib",
+      "ats": "Ashby",
+      "board": "doctolib",
+      "region": null,
+      "open_jobs": 119,
+      "eurojobs_berlin_jobs": 21
+    },
+    {
+      "name": "Taktile",
+      "slug": "taktile",
+      "ats": "Ashby",
+      "board": "taktile",
+      "region": null,
+      "open_jobs": 46,
+      "eurojobs_berlin_jobs": 19
+    },
+    {
+      "name": "Bertelsmann-Jobs",
+      "slug": "bertelsmann-jobs",
+      "ats": "SmartRecruiters",
+      "board": "bertelsmann-jobs",
+      "region": null,
+      "open_jobs": 998,
+      "eurojobs_berlin_jobs": 19
+    },
+    {
+      "name": "ABOUT YOU SE & Co. KG",
+      "slug": "about-you-se-co-kg",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 18
+    },
+    {
+      "name": "Almetra",
+      "slug": "almetra",
+      "ats": "Ashby",
+      "board": "almetra",
+      "region": null,
+      "open_jobs": 20,
+      "eurojobs_berlin_jobs": 16
+    },
+    {
+      "name": "Mistral AI",
+      "slug": "mistral-ai",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 16
+    },
+    {
+      "name": "IONOS EN",
+      "slug": "ionos-en",
+      "ats": "Greenhouse",
+      "board": "ionos",
+      "region": null,
+      "open_jobs": 45,
+      "eurojobs_berlin_jobs": 15
+    },
+    {
+      "name": "Almedia",
+      "slug": "almedia",
+      "ats": "Ashby",
+      "board": "almedia",
+      "region": null,
+      "open_jobs": 35,
+      "eurojobs_berlin_jobs": 14
+    },
+    {
+      "name": "Prior Labs",
+      "slug": "prior-labs",
+      "ats": "Ashby",
+      "board": "prior-labs",
+      "region": null,
+      "open_jobs": 26,
+      "eurojobs_berlin_jobs": 14
+    },
+    {
+      "name": "Delivery Hero",
+      "slug": "delivery-hero",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 13
+    },
+    {
+      "name": "1GLOBAL",
+      "slug": "1global",
+      "ats": "Workable",
+      "board": "1global",
+      "region": null,
+      "open_jobs": 73,
+      "eurojobs_berlin_jobs": 13
+    },
+    {
+      "name": "Dataciders SE",
+      "slug": "dataciders-se",
+      "ats": "Personio",
+      "board": "dataciders",
+      "region": null,
+      "open_jobs": 30,
+      "eurojobs_berlin_jobs": 13,
+      "host": "dataciders.jobs.personio.de"
+    },
+    {
+      "name": "Clera",
+      "slug": "clera",
+      "ats": "Ashby",
+      "board": "clera",
+      "region": null,
+      "open_jobs": 301,
+      "eurojobs_berlin_jobs": 12
+    },
+    {
+      "name": "Rivian and Volkswagen Group Technologies",
+      "slug": "rivian-and-volkswagen-group-technologies",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 12
+    },
+    {
+      "name": "Snowflake",
+      "slug": "snowflake",
+      "ats": "Ashby",
+      "board": "snowflake",
+      "region": null,
+      "open_jobs": 408,
+      "eurojobs_berlin_jobs": 12
+    },
+    {
+      "name": "IONOS DE",
+      "slug": "ionos-de",
+      "ats": "Greenhouse",
+      "board": "ionos",
+      "region": null,
+      "open_jobs": 45,
+      "eurojobs_berlin_jobs": 11
+    },
+    {
+      "name": "Medialine EuroTrade AG",
+      "slug": "medialine-eurotrade-ag",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 11
+    },
+    {
+      "name": "voize",
+      "slug": "voize",
+      "ats": "Ashby",
+      "board": "voize",
+      "region": null,
+      "open_jobs": 40,
+      "eurojobs_berlin_jobs": 11
+    },
+    {
+      "name": "Woodmark Group GmbH",
+      "slug": "woodmark-group-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 10
+    },
+    {
+      "name": "LiveEO GmbH",
+      "slug": "liveeo-gmbh",
+      "ats": "Personio",
+      "board": "liveeo-gmbh",
+      "region": null,
+      "open_jobs": 22,
+      "eurojobs_berlin_jobs": 10,
+      "host": "liveeo-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "CarOnSale",
+      "slug": "caronsale",
+      "ats": "Greenhouse",
+      "board": "caronsale",
+      "region": null,
+      "open_jobs": 87,
+      "eurojobs_berlin_jobs": 10
+    },
+    {
+      "name": "Cosuno",
+      "slug": "cosuno",
+      "ats": "Ashby",
+      "board": "cosuno",
+      "region": null,
+      "open_jobs": 28,
+      "eurojobs_berlin_jobs": 10
+    },
+    {
+      "name": "amiconsult GmbH",
+      "slug": "amiconsult-gmbh",
+      "ats": "Personio",
+      "board": "amiconsult",
+      "region": null,
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 10,
+      "host": "amiconsult.jobs.personio.de"
+    },
+    {
+      "name": "Proact Deutschland GmbH",
+      "slug": "proact-deutschland-gmbh",
+      "ats": "Personio",
+      "board": "proact",
+      "region": null,
+      "open_jobs": 14,
+      "eurojobs_berlin_jobs": 10,
+      "host": "proact.jobs.personio.de"
+    },
+    {
+      "name": "Aleph Alpha",
+      "slug": "aleph-alpha",
+      "ats": "Ashby",
+      "board": "alephalpha",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 9
+    },
+    {
+      "name": "Salesforce",
+      "slug": "salesforce",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 9
+    },
+    {
+      "name": "Rockstardevelopers GmbH",
+      "slug": "rockstardevelopers-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 9
+    },
+    {
+      "name": "Cloover",
+      "slug": "cloover",
+      "ats": "Personio",
+      "board": "cloover",
+      "region": null,
+      "open_jobs": 34,
+      "eurojobs_berlin_jobs": 9,
+      "host": "cloover.jobs.personio.de"
+    },
+    {
+      "name": "Reflex Aerospace GmbH",
+      "slug": "reflex-aerospace-gmbh",
+      "ats": "Personio",
+      "board": "reflex-aerospace-gmbh",
+      "region": null,
+      "open_jobs": 23,
+      "eurojobs_berlin_jobs": 9,
+      "host": "reflex-aerospace-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Rematiq",
+      "slug": "rematiq",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 9
+    },
+    {
+      "name": "Peec AI",
+      "slug": "peec-ai",
+      "ats": "Ashby",
+      "board": "peec",
+      "region": null,
+      "open_jobs": 36,
+      "eurojobs_berlin_jobs": 9
+    },
+    {
+      "name": "XITASO GmbH",
+      "slug": "xitaso-gmbh",
+      "ats": "Personio",
+      "board": "xitaso",
+      "region": null,
+      "open_jobs": 20,
+      "eurojobs_berlin_jobs": 9,
+      "host": "xitaso.jobs.personio.de"
+    },
+    {
+      "name": "Solactive AG",
+      "slug": "solactive-ag",
+      "ats": "Personio",
+      "board": "solactive",
+      "region": null,
+      "open_jobs": 22,
+      "eurojobs_berlin_jobs": 9,
+      "host": "solactive.jobs.personio.de"
+    },
+    {
+      "name": "CuspAI",
+      "slug": "cuspai",
+      "ats": "Ashby",
+      "board": "cuspai",
+      "region": null,
+      "open_jobs": 27,
+      "eurojobs_berlin_jobs": 9
+    },
+    {
+      "name": "Trading 212",
+      "slug": "trading-212",
+      "ats": "Ashby",
+      "board": "trading212",
+      "region": null,
+      "open_jobs": 43,
+      "eurojobs_berlin_jobs": 8
+    },
+    {
+      "name": "Swissbit",
+      "slug": "swissbit",
+      "ats": "Personio",
+      "board": "swissbit",
+      "region": null,
+      "open_jobs": 44,
+      "eurojobs_berlin_jobs": 8,
+      "host": "swissbit.jobs.personio.de"
+    },
+    {
+      "name": "codecentric AG",
+      "slug": "codecentric-ag",
+      "ats": "Personio",
+      "board": "codecentric",
+      "region": null,
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 8,
+      "host": "codecentric.jobs.personio.de"
+    },
+    {
+      "name": "OMMAX GmbH",
+      "slug": "ommax-gmbh",
+      "ats": "Personio",
+      "board": "ommax",
+      "region": null,
+      "open_jobs": 56,
+      "eurojobs_berlin_jobs": 8,
+      "host": "ommax.jobs.personio.de"
+    },
+    {
+      "name": "secida AG",
+      "slug": "secida-ag",
+      "ats": "Personio",
+      "board": "secida",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 8,
+      "host": "secida.jobs.personio.de"
+    },
+    {
+      "name": "KoRo",
+      "slug": "koro",
+      "ats": "Ashby",
+      "board": "koro",
+      "region": null,
+      "open_jobs": 19,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "Promethion Industries",
+      "slug": "promethion-industries",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "Reonic",
+      "slug": "reonic",
+      "ats": "Ashby",
+      "board": "reonic",
+      "region": null,
+      "open_jobs": 33,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "IONOS SE",
+      "slug": "ionos-se",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "Qorelo",
+      "slug": "qorelo",
+      "ats": "Ashby",
+      "board": "qorelo",
+      "region": null,
+      "open_jobs": 12,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "Scalian Germany AG",
+      "slug": "scalian-germany-ag",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "Collaboration Betters The World GmbH",
+      "slug": "collaboration-betters-the-world-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "NetBird",
+      "slug": "netbird",
+      "ats": "Ashby",
+      "board": "netbird",
+      "region": null,
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 7
+    },
+    {
+      "name": "Enpal",
+      "slug": "enpal",
+      "ats": "Ashby",
+      "board": "enpal",
+      "region": null,
+      "open_jobs": 186,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "Qonto",
+      "slug": "qonto",
+      "ats": "Ashby",
+      "board": "qonto",
+      "region": null,
+      "open_jobs": 56,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "CompuGroup Medical",
+      "slug": "compugroup-medical",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "SysEleven",
+      "slug": "syseleven",
+      "ats": "Personio",
+      "board": "syseleven",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 6,
+      "host": "syseleven.jobs.personio.de"
+    },
+    {
+      "name": "Andercore",
+      "slug": "andercore",
+      "ats": "Ashby",
+      "board": "andercore",
+      "region": null,
+      "open_jobs": 35,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "KAYAK",
+      "slug": "kayak",
+      "ats": "Ashby",
+      "board": "kayak",
+      "region": null,
+      "open_jobs": 44,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "Eye Security",
+      "slug": "eye-security",
+      "ats": "Ashby",
+      "board": "eye-security",
+      "region": null,
+      "open_jobs": 25,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "Digital Charging Solutions GmbH",
+      "slug": "digital-charging-solutions-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "Ashby",
+      "slug": "ashby",
+      "ats": "Ashby",
+      "board": "ashby",
+      "region": null,
+      "open_jobs": 63,
+      "eurojobs_berlin_jobs": 6
+    },
+    {
+      "name": "Arsipa GmbH",
+      "slug": "arsipa-gmbh",
+      "ats": "Recruitee",
+      "board": "arsipa",
+      "region": null,
+      "open_jobs": 134,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "B-works",
+      "slug": "b-works",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Hawk",
+      "slug": "hawk",
+      "ats": "Ashby",
+      "board": "hawk",
+      "region": null,
+      "open_jobs": 18,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Babbel",
+      "slug": "babbel",
+      "ats": "Ashby",
+      "board": "babbel",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "ai-coustics",
+      "slug": "ai-coustics",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "SWARCO",
+      "slug": "swarco",
+      "ats": "SmartRecruiters",
+      "board": "swarco",
+      "region": null,
+      "open_jobs": 154,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Pennylane",
+      "slug": "pennylane",
+      "ats": "Ashby",
+      "board": "pennylane",
+      "region": null,
+      "open_jobs": 211,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Taxfix",
+      "slug": "taxfix",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "OrderYOYO",
+      "slug": "orderyoyo",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "TYTAN Technologies GmbH",
+      "slug": "tytan-technologies-gmbh",
+      "ats": "Recruitee",
+      "board": "tytantechnologiesgmbh",
+      "region": null,
+      "open_jobs": 46,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "ICEYE",
+      "slug": "iceye",
+      "ats": "Ashby",
+      "board": "iceye",
+      "region": null,
+      "open_jobs": 195,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "bunch",
+      "slug": "bunch",
+      "ats": "Ashby",
+      "board": "bunch",
+      "region": null,
+      "open_jobs": 27,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "EMIL Group GmbH",
+      "slug": "emil-group-gmbh",
+      "ats": "Personio",
+      "board": "emil-group-gmbh",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 5,
+      "host": "emil-group-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Upvest",
+      "slug": "upvest",
+      "ats": "Ashby",
+      "board": "upvest",
+      "region": null,
+      "open_jobs": 23,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "StackFuel",
+      "slug": "stackfuel",
+      "ats": "Ashby",
+      "board": "stackfuel",
+      "region": null,
+      "open_jobs": 26,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Thinkport",
+      "slug": "thinkport",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "IDnow",
+      "slug": "idnow",
+      "ats": "Greenhouse",
+      "board": "idnow",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Meierhofer",
+      "slug": "meierhofer",
+      "ats": "Personio",
+      "board": "meierhofer",
+      "region": null,
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 5,
+      "host": "meierhofer.jobs.personio.de"
+    },
+    {
+      "name": "Kuro Technology",
+      "slug": "kuro-technology",
+      "ats": "Ashby",
+      "board": "kuro",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Melotech",
+      "slug": "melotech",
+      "ats": "Ashby",
+      "board": "melotech",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Mercanis",
+      "slug": "mercanis",
+      "ats": "Personio",
+      "board": "mercanis",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 5,
+      "host": "mercanis.jobs.personio.de"
+    },
+    {
+      "name": "Cito Transport Technologies GmbH",
+      "slug": "cito-transport-technologies-gmbh",
+      "ats": "Personio",
+      "board": "cito-transport-technologies",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 5,
+      "host": "cito-transport-technologies.jobs.personio.de"
+    },
+    {
+      "name": "Scopeland Technology GmbH",
+      "slug": "scopeland-technology-gmbh",
+      "ats": "Personio",
+      "board": "scopeland-technology-gmbh",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 5,
+      "host": "scopeland-technology-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Peak & Peak GmbH",
+      "slug": "peak-peak-gmbh",
+      "ats": "Personio",
+      "board": "peakpeak",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 5,
+      "host": "peakpeak.jobs.personio.de"
+    },
+    {
+      "name": "Sensmore",
+      "slug": "sensmore",
+      "ats": "Ashby",
+      "board": "sensmore",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Cortex Reply",
+      "slug": "cortex-reply",
+      "ats": "Recruitee",
+      "board": "cortexreply",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 5
+    },
+    {
+      "name": "Accenture",
+      "slug": "accenture",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Moss",
+      "slug": "moss",
+      "ats": "Ashby",
+      "board": "moss",
+      "region": null,
+      "open_jobs": 30,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Qdrant",
+      "slug": "qdrant",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "GetAway Group",
+      "slug": "getaway-group",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Netcom Connected Services GmbH",
+      "slug": "netcom-connected-services-gmbh",
+      "ats": "Personio",
+      "board": "netcom-connected-services-gmbh",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 4,
+      "host": "netcom-connected-services-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Lyceum",
+      "slug": "lyceum",
+      "ats": "Ashby",
+      "board": "lyceum",
+      "region": null,
+      "open_jobs": 23,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Augustus",
+      "slug": "augustus",
+      "ats": "Ashby",
+      "board": "augustus",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "atlantic.vc",
+      "slug": "atlantic-vc",
+      "ats": "Recruitee",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Flink",
+      "slug": "flink",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "status C AG",
+      "slug": "status-c-ag",
+      "ats": "Recruitee",
+      "board": "statuscag",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "DigitalService GmbH des Bundes",
+      "slug": "digitalservice-gmbh-des-bundes",
+      "ats": "Greenhouse",
+      "board": "digitalservice",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Luminovo",
+      "slug": "luminovo",
+      "ats": "Ashby",
+      "board": "luminovo",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "lemon.markets",
+      "slug": "lemon-markets",
+      "ats": "Ashby",
+      "board": "lemon-markets",
+      "region": null,
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Zenjob SE",
+      "slug": "zenjob-se",
+      "ats": "Ashby",
+      "board": "zenjob",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "ThePioneer",
+      "slug": "thepioneer",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "PROMOS consult",
+      "slug": "promos-consult",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "AVIV",
+      "slug": "aviv",
+      "ats": "Ashby",
+      "board": "aviv",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Kombo",
+      "slug": "kombo",
+      "ats": "Ashby",
+      "board": "kombo",
+      "region": null,
+      "open_jobs": 22,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "AeroVect",
+      "slug": "aerovect",
+      "ats": "Ashby",
+      "board": "aerovect",
+      "region": null,
+      "open_jobs": 44,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "GlassDollar",
+      "slug": "glassdollar",
+      "ats": "Personio",
+      "board": "glassdollar",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 4,
+      "host": "glassdollar.jobs.personio.de"
+    },
+    {
+      "name": "Superchat",
+      "slug": "superchat",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Rulemapping",
+      "slug": "rulemapping",
+      "ats": "Personio",
+      "board": "rulemapping",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 4,
+      "host": "rulemapping.jobs.personio.de"
+    },
+    {
+      "name": "Appsfactory",
+      "slug": "appsfactory",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "PAIR Finance",
+      "slug": "pair-finance",
+      "ats": "Personio",
+      "board": "pair",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 4,
+      "host": "pair.jobs.personio.de"
+    },
+    {
+      "name": "businessangels.de",
+      "slug": "businessangels-de",
+      "ats": "Personio",
+      "board": "businessangels",
+      "region": null,
+      "open_jobs": 28,
+      "eurojobs_berlin_jobs": 4,
+      "host": "businessangels.jobs.personio.de"
+    },
+    {
+      "name": "GRAYOAK",
+      "slug": "grayoak",
+      "ats": "Personio",
+      "board": "grayoak",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 4,
+      "host": "grayoak.jobs.personio.de"
+    },
+    {
+      "name": "Langdock",
+      "slug": "langdock",
+      "ats": "Ashby",
+      "board": "langdock",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "telli",
+      "slug": "telli",
+      "ats": "Ashby",
+      "board": "telli",
+      "region": null,
+      "open_jobs": 14,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Qontext",
+      "slug": "qontext",
+      "ats": "Ashby",
+      "board": "qontext",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "Autohaus Royal GmbH",
+      "slug": "autohaus-royal-gmbh",
+      "ats": "Personio",
+      "board": "autohaus-royal",
+      "region": null,
+      "open_jobs": 34,
+      "eurojobs_berlin_jobs": 4,
+      "host": "autohaus-royal.jobs.personio.de"
+    },
+    {
+      "name": "Stratos Asia",
+      "slug": "stratos-asia",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 4
+    },
+    {
+      "name": "RepRisk AG",
+      "slug": "reprisk-ag",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Legartis Technology AG",
+      "slug": "legartis-technology-ag",
+      "ats": "Personio",
+      "board": "legartis",
+      "region": null,
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 3,
+      "host": "legartis.jobs.personio.de"
+    },
+    {
+      "name": "deepset",
+      "slug": "deepset",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Linro",
+      "slug": "linro",
+      "ats": "Ashby",
+      "board": "linro",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Caspar Health",
+      "slug": "caspar-health",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Voyfai",
+      "slug": "voyfai",
+      "ats": "Ashby",
+      "board": "voyfai",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "NC GROUP GmbH",
+      "slug": "nc-group-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Windhoff Group",
+      "slug": "windhoff-group",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "JUPUS",
+      "slug": "jupus",
+      "ats": "Ashby",
+      "board": "jupus",
+      "region": null,
+      "open_jobs": 12,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "BEW Berliner Energie und Wärme GmbH",
+      "slug": "bew-berliner-energie-und-w-rme-gmbh",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "SAP Fioneer",
+      "slug": "sap-fioneer",
+      "ats": "Workable",
+      "board": "sap-fioneer",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "finanzen.net GmbH",
+      "slug": "finanzen-net-gmbh",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "NVIDIA",
+      "slug": "nvidia",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Knowunity GmbH",
+      "slug": "knowunity-gmbh",
+      "ats": "Ashby",
+      "board": "knowunity",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "HOLOPLOT",
+      "slug": "holoplot",
+      "ats": "Personio",
+      "board": "holoplot",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 3,
+      "host": "holoplot.jobs.personio.de"
+    },
+    {
+      "name": "New Monday GmbH",
+      "slug": "new-monday-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Limetax",
+      "slug": "limetax",
+      "ats": "Ashby",
+      "board": "limetax",
+      "region": null,
+      "open_jobs": 19,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Stillfront",
+      "slug": "stillfront",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Sandbox Interactive",
+      "slug": "sandbox-interactive",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Unzer",
+      "slug": "unzer",
+      "ats": "Lever",
+      "board": "unzer",
+      "region": "eu",
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Chrono24",
+      "slug": "chrono24",
+      "ats": "Personio",
+      "board": "chrono24",
+      "region": null,
+      "open_jobs": 19,
+      "eurojobs_berlin_jobs": 3,
+      "host": "chrono24.jobs.personio.de"
+    },
+    {
+      "name": "Neko Health",
+      "slug": "neko-health",
+      "ats": "Ashby",
+      "board": "neko-health",
+      "region": null,
+      "open_jobs": 99,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Tripledot Studios",
+      "slug": "tripledot-studios",
+      "ats": "Greenhouse",
+      "board": "tripledotstudios",
+      "region": null,
+      "open_jobs": 97,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Raisin",
+      "slug": "raisin",
+      "ats": "Greenhouse",
+      "board": "raisin",
+      "region": null,
+      "open_jobs": 31,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "EGYM",
+      "slug": "egym",
+      "ats": "Ashby",
+      "board": "egym",
+      "region": null,
+      "open_jobs": 37,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Turbine Kreuzberg GmbH",
+      "slug": "turbine-kreuzberg-gmbh",
+      "ats": "Personio",
+      "board": "turbine-kreuzberg",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 3,
+      "host": "turbine-kreuzberg.jobs.personio.de"
+    },
+    {
+      "name": "AIOS",
+      "slug": "aios",
+      "ats": "Ashby",
+      "board": "aios",
+      "region": null,
+      "open_jobs": 19,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Cohere",
+      "slug": "cohere",
+      "ats": "Ashby",
+      "board": "cohere",
+      "region": null,
+      "open_jobs": 127,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Truvio",
+      "slug": "truvio",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Aroundhome",
+      "slug": "aroundhome",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "meteocontrol GmbH",
+      "slug": "meteocontrol-gmbh",
+      "ats": "Personio",
+      "board": "meteocontrol",
+      "region": null,
+      "open_jobs": 35,
+      "eurojobs_berlin_jobs": 3,
+      "host": "meteocontrol.jobs.personio.de"
+    },
+    {
+      "name": "SR Security Research Labs",
+      "slug": "sr-security-research-labs",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Keyrock",
+      "slug": "keyrock",
+      "ats": "Ashby",
+      "board": "keyrock",
+      "region": null,
+      "open_jobs": 14,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "DRIVE Consulting",
+      "slug": "drive-consulting",
+      "ats": "Personio",
+      "board": "drive-consulting",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 3,
+      "host": "drive-consulting.jobs.personio.de"
+    },
+    {
+      "name": "Doodle",
+      "slug": "doodle",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "MILES Mobility",
+      "slug": "miles-mobility-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "MOTOR Ai",
+      "slug": "motor-ai",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Cortea",
+      "slug": "cortea",
+      "ats": "Ashby",
+      "board": "cortea",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Capmo",
+      "slug": "capmo",
+      "ats": "Personio",
+      "board": "capmo",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 3,
+      "host": "capmo.jobs.personio.de"
+    },
+    {
+      "name": "Circonomit",
+      "slug": "circonomit",
+      "ats": "Workable",
+      "board": "circonomit",
+      "region": null,
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "PERGOLUX",
+      "slug": "pergolux",
+      "ats": "Ashby",
+      "board": "pergolux",
+      "region": null,
+      "open_jobs": 44,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "WePush",
+      "slug": "wepush",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Deepslate",
+      "slug": "deepslate",
+      "ats": "Ashby",
+      "board": "deepslate",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Beam AI",
+      "slug": "beam-ai",
+      "ats": "Workable",
+      "board": "beam",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Arvana",
+      "slug": "arvana",
+      "ats": "Personio",
+      "board": "arvana",
+      "region": null,
+      "open_jobs": 12,
+      "eurojobs_berlin_jobs": 3,
+      "host": "arvana.jobs.personio.de"
+    },
+    {
+      "name": "VREY",
+      "slug": "vrey",
+      "ats": "Ashby",
+      "board": "vrey",
+      "region": null,
+      "open_jobs": 33,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Centric Software",
+      "slug": "centric-software",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "Payhawk",
+      "slug": "payhawk",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "dotbase medical GmbH",
+      "slug": "dotbase-medical-gmbh",
+      "ats": "Personio",
+      "board": "dotbase",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 3,
+      "host": "dotbase.jobs.personio.de"
+    },
+    {
+      "name": "CarByte GmbH",
+      "slug": "carbyte-gmbh",
+      "ats": "Personio",
+      "board": "carbyte",
+      "region": null,
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 3,
+      "host": "carbyte.jobs.personio.de"
+    },
+    {
+      "name": "Mirelo AI",
+      "slug": "mirelo-ai",
+      "ats": "Ashby",
+      "board": "mirelo",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 3
+    },
+    {
+      "name": "nscon network, security & consulting gmbh",
+      "slug": "nscon-network-security-consulting-gmbh",
+      "ats": "Personio",
+      "board": "nscon",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 3,
+      "host": "nscon.jobs.personio.de"
+    },
+    {
+      "name": "NOW GmbH Nationale Organisation für den Wandel in der Mobilität",
+      "slug": "now-gmbh-nationale-organisation-f-r-den-wandel-in-der-mobilit-t",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "denkwerk GmbH",
+      "slug": "denkwerk-gmbh",
+      "ats": "Personio",
+      "board": "denkwerk-gmbh",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "denkwerk-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Bonial International GmbH",
+      "slug": "bonial-international-gmbh",
+      "ats": "Recruitee",
+      "board": "bonial",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Diconium",
+      "slug": "diconium",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Alphapet Ventures GmbH",
+      "slug": "alphapet-ventures-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Freshfields",
+      "slug": "freshfields",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Cisco",
+      "slug": "cisco",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Springer Nature",
+      "slug": "springer-nature",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "ElevenLabs",
+      "slug": "elevenlabs",
+      "ats": "Ashby",
+      "board": "elevenlabs",
+      "region": null,
+      "open_jobs": 90,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Aceve",
+      "slug": "aceve",
+      "ats": "Ashby",
+      "board": "aceve",
+      "region": null,
+      "open_jobs": 34,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "azeti GmbH",
+      "slug": "azeti-gmbh",
+      "ats": "Personio",
+      "board": "azeti",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 2,
+      "host": "azeti.jobs.personio.de"
+    },
+    {
+      "name": "Glimmer",
+      "slug": "glimmer",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "team.blue Global",
+      "slug": "team-blue-global",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "PayPal",
+      "slug": "paypal",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Founders Factory",
+      "slug": "founders-factory",
+      "ats": "Ashby",
+      "board": "founders-factory",
+      "region": null,
+      "open_jobs": 27,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Volue",
+      "slug": "volue",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "JetBrains",
+      "slug": "jetbrains",
+      "ats": "Greenhouse",
+      "board": "jetbrains",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Readdle",
+      "slug": "readdle",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Jameda",
+      "slug": "jameda",
+      "ats": "Ashby",
+      "board": "jameda",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Prokuras GmbH",
+      "slug": "prokuras-gmbh",
+      "ats": "Personio",
+      "board": "prokuras",
+      "region": null,
+      "open_jobs": 20,
+      "eurojobs_berlin_jobs": 2,
+      "host": "prokuras.jobs.personio.de"
+    },
+    {
+      "name": "SpotmyEnergy",
+      "slug": "spotmyenergy",
+      "ats": "Personio",
+      "board": "spotmyenergy",
+      "region": null,
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 2,
+      "host": "spotmyenergy.jobs.personio.de"
+    },
+    {
+      "name": "Lightspeed Commerce",
+      "slug": "lightspeed-commerce",
+      "ats": "Ashby",
+      "board": "lightspeed",
+      "region": null,
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "iwoca",
+      "slug": "iwoca",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "SPREAD",
+      "slug": "spread",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "dsb Deutsche Sanierungsberatung GmbH",
+      "slug": "dsb-deutsche-sanierungsberatung-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "einhundert Energie GmbH",
+      "slug": "einhundert-energie-gmbh",
+      "ats": "Personio",
+      "board": "einhundert-energie-gmbh",
+      "region": null,
+      "open_jobs": 12,
+      "eurojobs_berlin_jobs": 2,
+      "host": "einhundert-energie-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "casavi GmbH",
+      "slug": "casavi-gmbh",
+      "ats": "Personio",
+      "board": "casavi",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "host": "casavi.jobs.personio.de"
+    },
+    {
+      "name": "imago stock & people GmbH",
+      "slug": "imago-stock-people-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "heyData GmbH",
+      "slug": "heydata-gmbh",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "ehotel AG",
+      "slug": "ehotel-ag",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Forto",
+      "slug": "forto",
+      "ats": "Ashby",
+      "board": "forto",
+      "region": null,
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Carhartt WIP",
+      "slug": "carhartt-wip",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Amaranth Advisory GmbH",
+      "slug": "amaranth-advisory-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Conductor LLC",
+      "slug": "conductor-llc",
+      "ats": "Rippling",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Coduct Solutions GmbH",
+      "slug": "coduct-solutions-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Zendesk",
+      "slug": "zendesk-inc",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "autarc",
+      "slug": "autarc",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Little Dot Studios Deutschland",
+      "slug": "little-dot-studios-deutschland",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Finanzfluss",
+      "slug": "finanzfluss",
+      "ats": "Personio",
+      "board": "finanzfluss",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 2,
+      "host": "finanzfluss.jobs.personio.de"
+    },
+    {
+      "name": "Enfuce",
+      "slug": "enfuce",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Acture",
+      "slug": "acture",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "JustPlay",
+      "slug": "justplay",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Workist GmbH",
+      "slug": "workist",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "fino data services GmbH",
+      "slug": "fino-data-services-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Adaption",
+      "slug": "adaption",
+      "ats": "Ashby",
+      "board": "adaption",
+      "region": null,
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Lissi GmbH",
+      "slug": "lissi-gmbh",
+      "ats": "Personio",
+      "board": "lissi",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 2,
+      "host": "lissi.jobs.personio.de"
+    },
+    {
+      "name": "Kipu Quantum GmbH",
+      "slug": "kipu-quantum-gmbh",
+      "ats": "Personio",
+      "board": "kipu-quantum",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "host": "kipu-quantum.jobs.personio.de"
+    },
+    {
+      "name": "Tilla",
+      "slug": "tilla",
+      "ats": "Ashby",
+      "board": "tilla",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Bitpanda",
+      "slug": "bitpanda",
+      "ats": "Greenhouse",
+      "board": "bitpanda",
+      "region": null,
+      "open_jobs": 26,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Carbmee",
+      "slug": "carbmee",
+      "ats": "Personio",
+      "board": "carbmee",
+      "region": null,
+      "open_jobs": 14,
+      "eurojobs_berlin_jobs": 2,
+      "host": "carbmee.jobs.personio.de"
+    },
+    {
+      "name": "Paradox",
+      "slug": "paradox",
+      "ats": "Ashby",
+      "board": "paradox",
+      "region": null,
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "adsquare GmbH",
+      "slug": "adsquare-gmbh",
+      "ats": "Personio",
+      "board": "adsquare",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "adsquare.jobs.personio.de"
+    },
+    {
+      "name": "adconova GmbH",
+      "slug": "adconova-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "LILT",
+      "slug": "lilt",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Vantis",
+      "slug": "vantis",
+      "ats": "Personio",
+      "board": "vantis",
+      "region": null,
+      "open_jobs": 33,
+      "eurojobs_berlin_jobs": 2,
+      "host": "vantis.jobs.personio.de"
+    },
+    {
+      "name": "Nubank",
+      "slug": "nubank",
+      "ats": "Ashby",
+      "board": "nubank",
+      "region": null,
+      "open_jobs": 91,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "familie redlich",
+      "slug": "familie-redlich",
+      "ats": "Personio",
+      "board": "familie-redlich",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "familie-redlich.jobs.personio.de"
+    },
+    {
+      "name": "WTS Germany",
+      "slug": "wts-germany",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "David Kennedy Recruitment",
+      "slug": "david-kennedy-recruitment",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Wonderful",
+      "slug": "wonderful",
+      "ats": "Ashby",
+      "board": "wonderful",
+      "region": null,
+      "open_jobs": 139,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Satellite Office",
+      "slug": "satellite-office",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Ingestro",
+      "slug": "ingestro",
+      "ats": "Recruitee",
+      "board": "ingestro",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "SIDES",
+      "slug": "sides",
+      "ats": "Personio",
+      "board": "sides",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "host": "sides.jobs.personio.de"
+    },
+    {
+      "name": "adjoe",
+      "slug": "adjoe",
+      "ats": "Ashby",
+      "board": "adjoe",
+      "region": null,
+      "open_jobs": 43,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "SIDES (SimplyDelivery GmbH)",
+      "slug": "sides-simplydelivery-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "DIGIT4U Business Solutions GmbH",
+      "slug": "digit4u-business-solutions-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "think-cell",
+      "slug": "think-cell",
+      "ats": "Greenhouse",
+      "board": "think-cell",
+      "region": null,
+      "open_jobs": 20,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Zattoo",
+      "slug": "zattoo",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "NeuroNation",
+      "slug": "neuronation",
+      "ats": "Personio",
+      "board": "neuronation",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 2,
+      "host": "neuronation.jobs.personio.de"
+    },
+    {
+      "name": "neuefische GmbH",
+      "slug": "neuefische-gmbh",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Baobab Insurance GmbH",
+      "slug": "baobab-insurance-gmbh",
+      "ats": "Recruitee",
+      "board": "baobabinsurancegmbh",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Rohlik",
+      "slug": "rohlik",
+      "ats": "Ashby",
+      "board": "rohlik",
+      "region": null,
+      "open_jobs": 67,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Hirschen Group GmbH",
+      "slug": "hirschen-group-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Nomos",
+      "slug": "nomos",
+      "ats": "Ashby",
+      "board": "nomos",
+      "region": null,
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "finmid",
+      "slug": "finmid",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Healy World GmbH",
+      "slug": "healy-world-gmbh",
+      "ats": "Personio",
+      "board": "healy-world-gmbh",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 2,
+      "host": "healy-world-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "EXOLAUNCH",
+      "slug": "exolaunch",
+      "ats": "Personio",
+      "board": "exolaunch",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "exolaunch.jobs.personio.de"
+    },
+    {
+      "name": "Bridgemaker GmbH",
+      "slug": "bridgemaker-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Taikonauten GmbH",
+      "slug": "taikonauten-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "vysion consulting gmbh",
+      "slug": "vysion-consulting-gmbh",
+      "ats": "Personio",
+      "board": "vysion-consulting-gmbh",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 2,
+      "host": "vysion-consulting-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "BEAT81",
+      "slug": "beat81",
+      "ats": "Greenhouse",
+      "board": "beat81",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Secfix",
+      "slug": "secfix",
+      "ats": "Ashby",
+      "board": "secfix",
+      "region": null,
+      "open_jobs": 18,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "NICE",
+      "slug": "nice",
+      "ats": "Greenhouse",
+      "board": "nice",
+      "region": null,
+      "open_jobs": 161,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "InfoTip Service GmbH",
+      "slug": "infotip-service-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "ESS Energy & Sales Services GmbH",
+      "slug": "ess-energy-sales-services-gmbh",
+      "ats": "Personio",
+      "board": "ess-energy-sales-services-gmbh",
+      "region": null,
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 2,
+      "host": "ess-energy-sales-services-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "OH-SO Digital",
+      "slug": "oh-so-digital",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Fuchs & Eule",
+      "slug": "fuchs-eule",
+      "ats": "Personio",
+      "board": "fuchs-eule",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "fuchs-eule.jobs.personio.de"
+    },
+    {
+      "name": "Anyone AI",
+      "slug": "anyone-ai",
+      "ats": "Ashby",
+      "board": "anyone-ai",
+      "region": null,
+      "open_jobs": 228,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "One Productivity Group",
+      "slug": "one-productivity-group",
+      "ats": "Personio",
+      "board": "one-productivity",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 2,
+      "host": "one-productivity.jobs.personio.de"
+    },
+    {
+      "name": "Contentpass",
+      "slug": "contentpass",
+      "ats": "Personio",
+      "board": "contentpass",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 2,
+      "host": "contentpass.jobs.personio.de"
+    },
+    {
+      "name": "Westernacher Consulting",
+      "slug": "westernacher-consulting",
+      "ats": "Lever",
+      "board": "westernacher",
+      "region": "eu",
+      "open_jobs": 102,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Kadmos",
+      "slug": "kadmos",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "areto consulting gmbh",
+      "slug": "areto-consulting-gmbh",
+      "ats": "Personio",
+      "board": "areto",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "areto.jobs.personio.de"
+    },
+    {
+      "name": "ethinking",
+      "slug": "ethinking",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Peak Ace AG",
+      "slug": "peak-ace-ag",
+      "ats": "Personio",
+      "board": "peakace",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 2,
+      "host": "peakace.jobs.personio.de"
+    },
+    {
+      "name": "juna.ai GmbH",
+      "slug": "juna-ai-gmbh",
+      "ats": "Personio",
+      "board": "juna-ai",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "host": "juna-ai.jobs.personio.de"
+    },
+    {
+      "name": "SECUINFRA",
+      "slug": "secuinfra",
+      "ats": "Personio",
+      "board": "secuinfra",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 2,
+      "host": "secuinfra.jobs.personio.de"
+    },
+    {
+      "name": "wealthAPI GmbH",
+      "slug": "wealthapi-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "Bitgrip",
+      "slug": "bitgrip",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 2
+    },
+    {
+      "name": "AMBOSS",
+      "slug": "amboss",
+      "ats": "Ashby",
+      "board": "amboss",
+      "region": null,
+      "open_jobs": 12,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Ledgy",
+      "slug": "ledgy",
+      "ats": "Greenhouse",
+      "board": "ledgy",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Hach",
+      "slug": "hach",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Cyber Insight GmbH",
+      "slug": "cyber-insight-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Nexus Deutschland",
+      "slug": "nexus-deutschland",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Unframe",
+      "slug": "unframe",
+      "ats": "Greenhouse",
+      "board": "unframe",
+      "region": null,
+      "open_jobs": 31,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Novanta",
+      "slug": "novanta",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Evalion GmbH",
+      "slug": "evalion-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "xorlab AG",
+      "slug": "xorlab-ag",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Loopario",
+      "slug": "loopario",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "getpress GmbH",
+      "slug": "getpress-gmbh",
+      "ats": "Personio",
+      "board": "getpress-gmbh",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1,
+      "host": "getpress-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Ojin",
+      "slug": "ojin",
+      "ats": "Greenhouse",
+      "board": "ojin",
+      "region": null,
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Eberhardt Service Group GmbH",
+      "slug": "eberhardt-service-group-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "EWOR GmbH",
+      "slug": "ewor-gmbh",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Motorola Solutions",
+      "slug": "motorola-solutions",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Berlin Bytes",
+      "slug": "berlin-bytes",
+      "ats": "Personio",
+      "board": "berlin-bytes",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "berlin-bytes.jobs.personio.de"
+    },
+    {
+      "name": "Future Energy Ventures",
+      "slug": "future-energy-ventures",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "AssistMe GmbH",
+      "slug": "assistme-gmbh",
+      "ats": "Personio",
+      "board": "assistme",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "assistme.jobs.personio.de"
+    },
+    {
+      "name": "Lovehoney Group",
+      "slug": "lovehoney-group",
+      "ats": "Lever",
+      "board": "lovehoneygroup",
+      "region": "eu",
+      "open_jobs": 33,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "GETAWAY",
+      "slug": "getaway",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "IGES Gruppe",
+      "slug": "iges-gruppe",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "LUMAS Art Editions GmbH",
+      "slug": "lumas-art-editions-gmbh",
+      "ats": "Personio",
+      "board": "lumas",
+      "region": null,
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 1,
+      "host": "lumas.jobs.personio.de"
+    },
+    {
+      "name": "tonies",
+      "slug": "tonies",
+      "ats": "Ashby",
+      "board": "tonies",
+      "region": null,
+      "open_jobs": 18,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Mendato GmbH",
+      "slug": "mendato-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "NFON AG",
+      "slug": "nfon-ag",
+      "ats": "Personio",
+      "board": "nfon",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 1,
+      "host": "nfon.jobs.personio.de"
+    },
+    {
+      "name": "Priceline",
+      "slug": "priceline",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Seven Senders",
+      "slug": "seven-senders",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Kong",
+      "slug": "kong",
+      "ats": "Ashby",
+      "board": "kong",
+      "region": null,
+      "open_jobs": 131,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "pathway solutions gmbh",
+      "slug": "pathway-solutions-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "BIT Capital GmbH",
+      "slug": "bit-capital-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Skeleton Technologies",
+      "slug": "skeleton-technologies",
+      "ats": "Workable",
+      "board": "skeleton-technologies",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Rapid Data GmbH Unternehmensberatung",
+      "slug": "rapid-data-gmbh-unternehmensberatung",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Neuraum Ventures GmbH",
+      "slug": "neuraum-ventures-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "XU Group",
+      "slug": "xu-group",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Dash0",
+      "slug": "dash0",
+      "ats": "Ashby",
+      "board": "dash0",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Cell Labs",
+      "slug": "cell-labs",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "dpa Deutsche Presse-Agentur GmbH",
+      "slug": "dpa-deutsche-presse-agentur-gmbh",
+      "ats": "Personio",
+      "board": "dpa",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 1,
+      "host": "dpa.jobs.personio.de"
+    },
+    {
+      "name": "GETEC",
+      "slug": "getec",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Strava",
+      "slug": "strava",
+      "ats": "Ashby",
+      "board": "strava",
+      "region": null,
+      "open_jobs": 27,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "SD Worx Group",
+      "slug": "sd-worx-group",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "BARFER'S",
+      "slug": "barfer-s",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "MEINDENTIST",
+      "slug": "meindentist",
+      "ats": "Personio",
+      "board": "meindentist",
+      "region": null,
+      "open_jobs": 46,
+      "eurojobs_berlin_jobs": 1,
+      "host": "meindentist.jobs.personio.de"
+    },
+    {
+      "name": "re:cap",
+      "slug": "re-cap",
+      "ats": "Ashby",
+      "board": "re-cap",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "VIRO Group",
+      "slug": "viro-group",
+      "ats": "Recruitee",
+      "board": "viro",
+      "region": null,
+      "open_jobs": 77,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "7Learnings GmbH",
+      "slug": "7learnings-gmbh",
+      "ats": "Personio",
+      "board": "7learnings",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "7learnings.jobs.personio.de"
+    },
+    {
+      "name": "Christ Capital GmbH",
+      "slug": "christ-capital-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Voodoo",
+      "slug": "voodoo",
+      "ats": "Ashby",
+      "board": "voodoo",
+      "region": null,
+      "open_jobs": 99,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "DOMUS Consult Wirtschaftsberatungsgesellschaft mbH",
+      "slug": "domus-consult-wirtschaftsberatungsgesellschaft-mbh",
+      "ats": "Recruitee",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "mama health",
+      "slug": "mama-health",
+      "ats": "Personio",
+      "board": "mamahealth",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "mamahealth.jobs.personio.de"
+    },
+    {
+      "name": "Bling Services GmbH",
+      "slug": "bling-services-gmbh",
+      "ats": "Personio",
+      "board": "bling-services-gmbh",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "bling-services-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "Project Q",
+      "slug": "project-q",
+      "ats": "Personio",
+      "board": "project-q",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "project-q.jobs.personio.de"
+    },
+    {
+      "name": "Zauber",
+      "slug": "zauber",
+      "ats": "Ashby",
+      "board": "zauber",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Exclusive Networks",
+      "slug": "exclusive-networks",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Degura GmbH",
+      "slug": "degura-gmbh",
+      "ats": "Workable",
+      "board": "degura-gmbh",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Corpay",
+      "slug": "corpay",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Good Maven",
+      "slug": "good-maven",
+      "ats": "Ashby",
+      "board": "goodmaven",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "DataGuard",
+      "slug": "dataguard",
+      "ats": "Ashby",
+      "board": "dataguard",
+      "region": null,
+      "open_jobs": 14,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Parallel",
+      "slug": "parallel",
+      "ats": "Ashby",
+      "board": "parallel",
+      "region": null,
+      "open_jobs": 41,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "CrewAI",
+      "slug": "crewai",
+      "ats": "Workable",
+      "board": "crewai",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Machine Learning Reply",
+      "slug": "machine-learning-reply",
+      "ats": "Recruitee",
+      "board": "machinelearningreply",
+      "region": null,
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Ablefy",
+      "slug": "ablefy",
+      "ats": "Breezy",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Dr. Ansay Ltd.",
+      "slug": "dr-ansay-ltd",
+      "ats": "Recruitee",
+      "board": "dransay",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Neurawork GmbH & Co. KG",
+      "slug": "neurawork-gmbh-co-kg",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Flinn",
+      "slug": "flinn",
+      "ats": "Ashby",
+      "board": "flinn",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "DSV-Gruppe",
+      "slug": "dsv-gruppe",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Checkly",
+      "slug": "checkly",
+      "ats": "Ashby",
+      "board": "checkly",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Menlo79 GmbH",
+      "slug": "menlo79-gmbh",
+      "ats": "Personio",
+      "board": "menlo79-gmbh",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "menlo79-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "KD Pharma",
+      "slug": "kd-pharma",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Logistica OS",
+      "slug": "logistica-os",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Crystal Intelligence",
+      "slug": "crystal-intelligence",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Payrails GmbH",
+      "slug": "payrails-gmbh",
+      "ats": "Ashby",
+      "board": "payrails",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "G+D Netcetera",
+      "slug": "g-d-netcetera",
+      "ats": "Workable",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Climate Analytics",
+      "slug": "climate-analytics",
+      "ats": "Personio",
+      "board": "climate",
+      "region": null,
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "host": "climate.jobs.personio.de"
+    },
+    {
+      "name": "Ostrom",
+      "slug": "ostrom",
+      "ats": "Ashby",
+      "board": "ostrom",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "8returns",
+      "slug": "8returns",
+      "ats": "Ashby",
+      "board": "8returns",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Merantix Momentum",
+      "slug": "merantix-momentum",
+      "ats": "Personio",
+      "board": "merantix-momentum",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "merantix-momentum.jobs.personio.de"
+    },
+    {
+      "name": "Freshworks",
+      "slug": "freshworks",
+      "ats": "SmartRecruiters",
+      "board": "freshworks",
+      "region": null,
+      "open_jobs": 113,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Xaver",
+      "slug": "xaver",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "ib vogt GmbH",
+      "slug": "ib-vogt-gmbh",
+      "ats": "SmartRecruiters",
+      "board": "ib-vogt-gmbh",
+      "region": null,
+      "open_jobs": 62,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Nextcloud",
+      "slug": "nextcloud",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Streem Energy",
+      "slug": "streem-energy",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Ariadne GmbH",
+      "slug": "ariadne-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Focused Energy",
+      "slug": "focused-energy",
+      "ats": "Ashby",
+      "board": "focused",
+      "region": null,
+      "open_jobs": 40,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Cardmarket",
+      "slug": "cardmarket",
+      "ats": "Personio",
+      "board": "cardmarket",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "cardmarket.jobs.personio.de"
+    },
+    {
+      "name": "ATS",
+      "slug": "ats",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "NEON Software Solutions",
+      "slug": "neon-software-solutions",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Grabarz & Partner",
+      "slug": "grabarz-partner",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "P&T Software",
+      "slug": "p-t-software",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Voicemod",
+      "slug": "voicemod",
+      "ats": "Ashby",
+      "board": "voicemod",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "GlassFlow",
+      "slug": "glassflow",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "matchmatch",
+      "slug": "matchmatch",
+      "ats": "Ashby",
+      "board": "matchmatch",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Alpega",
+      "slug": "alpega",
+      "ats": "Greenhouse",
+      "board": "alpega",
+      "region": null,
+      "open_jobs": 14,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "<3 koppla",
+      "slug": "3-koppla",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "MAIA",
+      "slug": "maia",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "MotherDuck",
+      "slug": "motherduck",
+      "ats": "Ashby",
+      "board": "motherduck",
+      "region": null,
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "IT Studio Rech GmbH",
+      "slug": "it-studio-rech-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Max-Planck-Institut für Bildungsforschung",
+      "slug": "max-planck-institut-fur-bildungsforschung",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "easybill GmbH",
+      "slug": "easybill-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Pliant",
+      "slug": "pliant",
+      "ats": "Ashby",
+      "board": "pliant",
+      "region": null,
+      "open_jobs": 29,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "BlickSolutions GmbH",
+      "slug": "blicksolutions-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Watershed",
+      "slug": "watershed",
+      "ats": "Ashby",
+      "board": "watershed",
+      "region": null,
+      "open_jobs": 40,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Next Lotto GmbH",
+      "slug": "next-lotto-gmbh",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "CALIMA",
+      "slug": "calima",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "EcoVadis",
+      "slug": "ecovadis",
+      "ats": "SmartRecruiters",
+      "board": "ecovadis",
+      "region": null,
+      "open_jobs": 30,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "HateAid gGmbH",
+      "slug": "hateaid-ggmbh",
+      "ats": "Personio",
+      "board": "hateaid",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1,
+      "host": "hateaid.jobs.personio.de"
+    },
+    {
+      "name": "Wire",
+      "slug": "wire",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Tourlane",
+      "slug": "tourlane",
+      "ats": "Ashby",
+      "board": "tourlane",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Artsy and Artnet",
+      "slug": "artsy-and-artnet",
+      "ats": "Ashby",
+      "board": "artsy",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "getolo GmbH",
+      "slug": "getolo-gmbh",
+      "ats": "Workable",
+      "board": "getolo",
+      "region": null,
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Roboyo",
+      "slug": "roboyo",
+      "ats": "Greenhouse",
+      "board": "roboyo",
+      "region": null,
+      "open_jobs": 28,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "flaconi",
+      "slug": "flaconi",
+      "ats": "Greenhouse",
+      "board": "flaconi",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Care Companion GmbH",
+      "slug": "care-companion-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Estrel",
+      "slug": "estrel",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Buena",
+      "slug": "buena",
+      "ats": "Ashby",
+      "board": "buena",
+      "region": null,
+      "open_jobs": 28,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Chapter 2",
+      "slug": "chapter-2",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Navaris",
+      "slug": "navaris",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Seqana GmbH",
+      "slug": "seqana-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Perk",
+      "slug": "perk",
+      "ats": "Ashby",
+      "board": "perk",
+      "region": null,
+      "open_jobs": 101,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Lautsprecher Teufel GmbH",
+      "slug": "lautsprecher-teufel-gmbh",
+      "ats": "Personio",
+      "board": "lautsprecherteufel",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1,
+      "host": "lautsprecherteufel.jobs.personio.de"
+    },
+    {
+      "name": "EAM Trusted Advisor GmbH",
+      "slug": "eam-trusted-advisor-gmbh",
+      "ats": "Personio",
+      "board": "eam-trusted-advisor",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "eam-trusted-advisor.jobs.personio.de"
+    },
+    {
+      "name": "Maesn",
+      "slug": "maesn",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Digital Turbine",
+      "slug": "digital-turbine",
+      "ats": "Workday",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Clipbook",
+      "slug": "clipbook",
+      "ats": "Ashby",
+      "board": "clipbook",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Artificial Labs",
+      "slug": "artificial-labs",
+      "ats": "Ashby",
+      "board": "artificial",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Vestlane",
+      "slug": "vestlane",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Nevis Security",
+      "slug": "nevis-security",
+      "ats": "Personio",
+      "board": "nevis",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "nevis.jobs.personio.de"
+    },
+    {
+      "name": "Univention",
+      "slug": "univention",
+      "ats": "Personio",
+      "board": "univention",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "univention.jobs.personio.de"
+    },
+    {
+      "name": "Klim",
+      "slug": "klim",
+      "ats": "Ashby",
+      "board": "klim",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "GameDuell",
+      "slug": "gameduell",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Albert Schweitzer Stiftung für unsere Mitwelt",
+      "slug": "albert-schweitzer-stiftung-f-r-unsere-mitwelt",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "CONROO GmbH",
+      "slug": "conroo-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Plentific",
+      "slug": "plentific",
+      "ats": "Ashby",
+      "board": "plentific",
+      "region": null,
+      "open_jobs": 12,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "The Focusrite Group",
+      "slug": "the-focusrite-group",
+      "ats": "Workable",
+      "board": "the",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "VertiGIS GmbH",
+      "slug": "vertigis-gmbh",
+      "ats": "Recruitee",
+      "board": "vertigis",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Uplane",
+      "slug": "uplane",
+      "ats": "Ashby",
+      "board": "uplane",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Share",
+      "slug": "share",
+      "ats": "Ashby",
+      "board": "share",
+      "region": null,
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Sage AI Labs",
+      "slug": "sage-ai-labs",
+      "ats": "Ashby",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "TeamViewer Germany GmbH",
+      "slug": "teamviewer-germany-gmbh",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Mondoo",
+      "slug": "mondoo",
+      "ats": "Ashby",
+      "board": "mondoo",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "topi GmbH",
+      "slug": "topi-gmbh",
+      "ats": "Personio",
+      "board": "topi",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "topi.jobs.personio.de"
+    },
+    {
+      "name": "Fusion Consulting",
+      "slug": "fusion-consulting",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "handly",
+      "slug": "handly",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "GIATA",
+      "slug": "giata",
+      "ats": "Personio",
+      "board": "giata",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "giata.jobs.personio.de"
+    },
+    {
+      "name": "Deutscher BundeswehrVerband e.V.",
+      "slug": "deutscher-bundeswehrverband-e-v",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "YLD.com",
+      "slug": "yld-com",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Sunday Natural",
+      "slug": "sunday-natural",
+      "ats": "Ashby",
+      "board": "sunday-natural",
+      "region": null,
+      "open_jobs": 20,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Pasqal",
+      "slug": "pasqal",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "GLS/NXT",
+      "slug": "gls-nxt",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "CloudFactory",
+      "slug": "cloudfactory",
+      "ats": "Workable",
+      "board": "cloudfactory",
+      "region": null,
+      "open_jobs": 75,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "FINNOFLEET GmbH",
+      "slug": "finnofleet-gmbh",
+      "ats": "Personio",
+      "board": "finnofleet",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1,
+      "host": "finnofleet.jobs.personio.de"
+    },
+    {
+      "name": "Smartbroker AG",
+      "slug": "smartbroker-ag",
+      "ats": "Personio",
+      "board": "smartbroker",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1,
+      "host": "smartbroker.jobs.personio.de"
+    },
+    {
+      "name": "tink GmbH",
+      "slug": "tink-gmbh",
+      "ats": "Personio",
+      "board": "tink-gmbh",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1,
+      "host": "tink-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "ARC Intelligence GmbH",
+      "slug": "arc-intelligence-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "PREMATCH Sports GmbH",
+      "slug": "prematch-sports-gmbh",
+      "ats": "Personio",
+      "board": "prematch-sports-gmbh",
+      "region": null,
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 1,
+      "host": "prematch-sports-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "tante-e GmbH",
+      "slug": "tante-e-gmbh",
+      "ats": "Personio",
+      "board": "tante-e",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "tante-e.jobs.personio.de"
+    },
+    {
+      "name": "ProKanDo GmbH",
+      "slug": "prokando-gmbh",
+      "ats": "Personio",
+      "board": "prokando",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 1,
+      "host": "prokando.jobs.personio.de"
+    },
+    {
+      "name": "Telecomputer GmbH",
+      "slug": "telecomputer-gmbh",
+      "ats": "Personio",
+      "board": "telecomputer-gmbh",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "telecomputer-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "3C Deutschland GmbH",
+      "slug": "3c-deutschland-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Base Compute",
+      "slug": "base-compute",
+      "ats": "Ashby",
+      "board": "basecompute",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "acemate.ai",
+      "slug": "acemate-ai",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Securitas",
+      "slug": "securitas",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "AVOW",
+      "slug": "avow",
+      "ats": "Personio",
+      "board": "avow",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "avow.jobs.personio.de"
+    },
+    {
+      "name": "EPI-USE",
+      "slug": "epi-use",
+      "ats": "Personio",
+      "board": "epi-use",
+      "region": null,
+      "open_jobs": 24,
+      "eurojobs_berlin_jobs": 1,
+      "host": "epi-use.jobs.personio.de"
+    },
+    {
+      "name": "Xcelirate",
+      "slug": "xcelirate",
+      "ats": "Workable",
+      "board": "xcelirate",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Passionfroot",
+      "slug": "passionfroot",
+      "ats": "Ashby",
+      "board": "passionfroot",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "FeverUp",
+      "slug": "feverup",
+      "ats": "Greenhouse",
+      "board": "feverup",
+      "region": null,
+      "open_jobs": 595,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "iSpeedToLead",
+      "slug": "ispeedtolead",
+      "ats": "Ashby",
+      "board": "ispeedtolead",
+      "region": null,
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "valantic Software & Technology Innovations GmbH",
+      "slug": "valantic-software-technology-innovations-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "VERDURE GmbH",
+      "slug": "verdure-gmbh",
+      "ats": "Personio",
+      "board": "verdure",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "verdure.jobs.personio.de"
+    },
+    {
+      "name": "SalesPlaybook AG",
+      "slug": "salesplaybook-ag",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Global Energy Interconnection Research Institute Europe GmbH",
+      "slug": "global-energy-interconnection-research-institute-europe-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "VIER",
+      "slug": "vier",
+      "ats": "Personio",
+      "board": "vier",
+      "region": null,
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 1,
+      "host": "vier.jobs.personio.de"
+    },
+    {
+      "name": "DNS:NET Internet Service GmbH",
+      "slug": "dns-net-internet-service-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "EIT RawMaterials",
+      "slug": "eit-rawmaterials",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "AIRMO",
+      "slug": "airmo",
+      "ats": "Personio",
+      "board": "airmo",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1,
+      "host": "airmo.jobs.personio.de"
+    },
+    {
+      "name": "Gradyent",
+      "slug": "gradyent",
+      "ats": "Greenhouse",
+      "board": "gradyent",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "ICE Services",
+      "slug": "ice-services",
+      "ats": "Greenhouse",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Honeysales",
+      "slug": "honeysales",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Templafy",
+      "slug": "templafy",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Stackgini GmbH",
+      "slug": "stackgini-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "PiNCAMP",
+      "slug": "pincamp",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "ZDF Digital Medienproduktion GmbH",
+      "slug": "zdf-digital-medienproduktion-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Umbrella Unternehmensberatung GmbH",
+      "slug": "umbrella-unternehmensberatung-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "D4L data4life gGmbH",
+      "slug": "d4l-data4life-ggmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "TESVOLT AG",
+      "slug": "tesvolt-ag",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Beckers Group",
+      "slug": "beckers-group",
+      "ats": "SmartRecruiters",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "soonami.io GmbH",
+      "slug": "soonami-io-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Media4Care GmbH",
+      "slug": "media4care-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Tavily",
+      "slug": "tavily",
+      "ats": "Greenhouse",
+      "board": "tavily",
+      "region": null,
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "blended.io",
+      "slug": "blended-io",
+      "ats": "Breezy",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "WaveSix Labs",
+      "slug": "wavesix-labs",
+      "ats": "Personio",
+      "board": "wavesix",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "wavesix.jobs.personio.de"
+    },
+    {
+      "name": "Reteam",
+      "slug": "reteam",
+      "ats": "Ashby",
+      "board": "reteam",
+      "region": null,
+      "open_jobs": 94,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Nomic Foundation",
+      "slug": "nomic-foundation",
+      "ats": "Ashby",
+      "board": "nomic",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "INERATEC GmbH",
+      "slug": "ineratec-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "High-Tech Gründerfonds Management GmbH",
+      "slug": "high-tech-gr-nderfonds-management-gmbh",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Blümlein AI & Automation GmbH",
+      "slug": "bl-mlein-ai-automation-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Dunia Innovations",
+      "slug": "dunia-innovations",
+      "ats": "Personio",
+      "board": "dunia",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "dunia.jobs.personio.de"
+    },
+    {
+      "name": "Karla",
+      "slug": "karla",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "POELLATH",
+      "slug": "poellath",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "HIRSCHTEC",
+      "slug": "hirschtec",
+      "ats": "Personio",
+      "board": "hirschtec",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 1,
+      "host": "hirschtec.jobs.personio.de"
+    },
+    {
+      "name": "FORTIS",
+      "slug": "fortis",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "moysies & partners GmbH",
+      "slug": "moysies-partners-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Routine Labs",
+      "slug": "routine-labs",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Nexus Nova GmbH",
+      "slug": "nexus-nova-gmbh",
+      "ats": "Personio",
+      "board": "nexus-nova",
+      "region": null,
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "host": "nexus-nova.jobs.personio.de"
+    },
+    {
+      "name": "Proalpha Group",
+      "slug": "proalpha-group",
+      "ats": "Greenhouse",
+      "board": "proalphagroup",
+      "region": null,
+      "open_jobs": 36,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Scavenger AI",
+      "slug": "scavenger-ai",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Bakken & Bæck",
+      "slug": "bakken-b-ck",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Bees & Bears GmbH",
+      "slug": "bees-bears-gmbh",
+      "ats": "Personio",
+      "board": "bees-bears-gmbh",
+      "region": null,
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1,
+      "host": "bees-bears-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "dots Software",
+      "slug": "dots-software",
+      "ats": "Personio",
+      "board": "dots",
+      "region": null,
+      "open_jobs": 0,
+      "eurojobs_berlin_jobs": 1,
+      "host": "dots.jobs.personio.de"
+    },
+    {
+      "name": "Eshop Guide",
+      "slug": "eshop-guide",
+      "ats": "Personio",
+      "board": "eshop-guide",
+      "region": null,
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 1,
+      "host": "eshop-guide.jobs.personio.de"
+    },
+    {
+      "name": "XAAS",
+      "slug": "xaas",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "intellux consulting GmbH",
+      "slug": "intellux-consulting-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "asgoodasnew electronics GmbH",
+      "slug": "asgoodasnew-electronics-gmbh",
+      "ats": "Personio",
+      "board": "asgoodasnew-electronics-gmbh",
+      "region": null,
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 1,
+      "host": "asgoodasnew-electronics-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "FastRocket GmbH",
+      "slug": "fastrocket-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "WorkSimple",
+      "slug": "worksimple",
+      "ats": "Personio",
+      "board": "worksimple",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "worksimple.jobs.personio.de"
+    },
+    {
+      "name": "brandung GmbH",
+      "slug": "brandung",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Perseus Technologies GmbH",
+      "slug": "perseus-technologies-gmbh",
+      "ats": "Personio",
+      "board": "perseus",
+      "region": null,
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "host": "perseus.jobs.personio.de"
+    },
+    {
+      "name": "PROFI Engineering Systems AG",
+      "slug": "profi-engineering-systems-ag",
+      "ats": "Personio",
+      "board": "profi-engineering-systems-ag",
+      "region": null,
+      "open_jobs": 22,
+      "eurojobs_berlin_jobs": 1,
+      "host": "profi-engineering-systems-ag.jobs.personio.de"
+    },
+    {
+      "name": "Ssiam Recruitment",
+      "slug": "ssiam-recruitment",
+      "ats": "Teamtailor",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Storymachine GmbH",
+      "slug": "storymachine-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Alice&Bob.Company",
+      "slug": "alice-bob-company",
+      "ats": "Personio",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Applysia GmbH",
+      "slug": "applysia-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Stella.Coach - First virtual AI coach",
+      "slug": "stella-coach-first-virtual-ai-coach",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "synaforce GmbH",
+      "slug": "synaforce-gmbh",
+      "ats": "Personio",
+      "board": "synaforce-gmbh",
+      "region": null,
+      "open_jobs": 22,
+      "eurojobs_berlin_jobs": 1,
+      "host": "synaforce-gmbh.jobs.personio.de"
+    },
+    {
+      "name": "ST. ROBO GmbH",
+      "slug": "st-robo-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "Assecor GmbH",
+      "slug": "assecor-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "NetFlows",
+      "slug": "netflows",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "super.AI",
+      "slug": "super-ai",
+      "ats": "Personio",
+      "board": "super-ai",
+      "region": null,
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1,
+      "host": "super-ai.jobs.personio.de"
+    },
+    {
+      "name": "Make IT fix GmbH",
+      "slug": "make-it-fix-gmbh",
+      "ats": "Join",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    },
+    {
+      "name": "knk Gruppe",
+      "slug": "knk-gruppe",
+      "ats": "Personio",
+      "board": "knk-gruppe",
+      "region": null,
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1,
+      "host": "knk-gruppe.jobs.personio.de"
+    },
+    {
+      "name": "global CT",
+      "slug": "global-ct",
+      "ats": "Personio",
+      "board": "globalct",
+      "region": null,
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 1,
+      "host": "globalct.jobs.personio.de"
+    },
+    {
+      "name": "Rlay",
+      "slug": "rlay",
+      "ats": "Breezy",
+      "board": null,
+      "region": null,
+      "open_jobs": null,
+      "eurojobs_berlin_jobs": 1
+    }
+  ]
+}

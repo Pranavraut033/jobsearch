@@ -1,0 +1,8 @@
+{
+  "name": "eurojobs-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Job search scripts: eurojobs.ai via Lightpanda or its API, plus employers' public ATS boards",
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

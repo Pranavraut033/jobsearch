@@ -1,0 +1,11 @@
+{
+  "name": "eurojobs-plugin",
+  "owner": { "name": "Pranavraut033" },
+  "plugins": [
+    {
+      "name": "eurojobs",
+      "source": "./",
+      "description": "Fetch IT jobs from eurojobs.ai and employers' public ATS boards (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio), and find each job's final posting page. No API keys."
+    }
+  ]
+}

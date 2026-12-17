@@ -1,0 +1,7 @@
+{
+  "name": "eurojobs",
+  "version": "1.0.0",
+  "description": "Fetch IT job postings from eurojobs.ai (Lightpanda headless browser or its public API) and from employers' own public ATS boards, then find each job's final posting page. No API keys needed.",
+  "license": "MIT",
+  "keywords": ["jobs", "job-search", "lightpanda", "ats", "greenhouse", "lever", "ashby", "personio"]
+}
