@@ -3,7 +3,7 @@
 // `_loc` is every location string we know of (used for filtering, never written out).
 // Only public, keyless, documented-or-widely-used JSON/XML endpoints are used. No apply endpoints.
 
-export const UA = 'eurojobs-fetch/1.0 (personal job search script)';
+export const UA = 'jobsearch-plugin/1.0 (personal job search script)';
 
 async function get(url, accept = 'application/json') {
   const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, signal: AbortSignal.timeout(30000) });
@@ -261,6 +261,7 @@ const ADAPTERS = {
         });
       }
       if (!added) break;
+      if (page === (b.maxPages ?? 8)) out.truncated = true; // more pages may exist
       await new Promise((r) => setTimeout(r, 500));
     }
     return out;

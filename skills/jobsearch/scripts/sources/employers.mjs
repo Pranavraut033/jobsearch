@@ -24,11 +24,12 @@ async function readBoard(b, o) {
   const key = `board-${b.ats}-${b.board}${b.region ? `-${b.region}` : ''}`;
   if (!o.noCache) {
     const hit = cacheGet(`${key}-desc`, TTL) ?? (o.withDesc ? null : cacheGet(key, TTL));
-    if (hit) return { list: hit.list, cached: true };
+    if (hit) return { list: hit.list, cached: true, truncated: hit.truncated };
   }
   const list = await adapterFor(b.ats)({ ...b, withDesc: o.withDesc });
-  if (list !== null) cacheSet(o.withDesc ? `${key}-desc` : key, { list });
-  return { list, cached: false };
+  const truncated = Boolean(list?.truncated);
+  if (list !== null) cacheSet(o.withDesc ? `${key}-desc` : key, { list, truncated });
+  return { list, cached: false, truncated };
 }
 
 export async function fetchEmployers(o) {
@@ -55,7 +56,8 @@ export async function fetchEmployers(o) {
   await Promise.all([...lanes.values()].map(async (lane) => {
     for (const b of lane) {
       try {
-        const { list, cached } = await readBoard(b, o);
+        const { list, cached, truncated } = await readBoard(b, o);
+        if (truncated) failed.push(`${b.name} (${b.ats}/${b.board}): only the first ${list.length} jobs were read (page limit)`);
         if (cached) fromCache += 1;
         if (list === null) failed.push(`${b.name} (${b.ats}/${b.board}): board not found`);
         else {

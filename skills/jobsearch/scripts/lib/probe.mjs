@@ -37,16 +37,17 @@ export async function tryBoard(ats, slug, { delayMs = 500 } = {}) {
     const jobs = await adapter({ board: slug, ats: key, withDesc: false });
     if (jobs === null || jobs === undefined) return null;
     if (NEEDS_JOBS.has(key) && !jobs.length) return null;
-    return { ats: key, board: slug, open_jobs: jobs.length };
+    const de = /germany|deutschland|\bde\b|berlin|m[uü]nchen|munich|hamburg|k[oö]ln|cologne|frankfurt|stuttgart|d[uü]sseldorf|leipzig|dresden|hannover|n[uü]rnberg|bremen|dortmund|essen|bonn/i;
+    return { ats: key, board: slug, open_jobs: jobs.length, germany_jobs: jobs.filter((j) => de.test(`${j.location ?? ''} ${j._loc ?? ''} ${j.country ?? ''}`)).length };
   } catch { return null; } finally { await sleep(delayMs); }
 }
 
 // Try the given ATS list (default: all, by popularity) for each slug variant. First hit wins.
-export async function findBoard(name, { atsList = POPULARITY, delayMs = 500, maxSlugs = 6, slugs = slugVariants(name).slice(0, maxSlugs) } = {}) {
+export async function findBoard(name, { atsList = POPULARITY, delayMs = 500, maxSlugs = 6, requireGermany = false, slugs = slugVariants(name).slice(0, maxSlugs) } = {}) {
   for (const ats of atsList) {
     for (const slug of slugs) {
       const hit = await tryBoard(ats, slug, { delayMs });
-      if (hit) return hit;
+      if (hit && (!requireGermany || hit.germany_jobs > 0)) return hit; // a board with no German job is probably another company with the same name
     }
   }
   return null;

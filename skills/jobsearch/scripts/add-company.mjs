@@ -6,7 +6,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { adapterFor } from './sources/ats.mjs';
+import { adapterFor, UA } from './sources/ats.mjs';
 
 // Returns { ats, board, region?, host? } or null.
 export function detectBoard(input) {
@@ -28,6 +28,18 @@ export function detectBoard(input) {
   return null;
 }
 
+// A company homepage or careers page that is not itself on an ATS: look for a link to one in the page.
+export async function findAtsLink(pageUrl, fetchFn = fetch) {
+  const res = await fetchFn(pageUrl, { headers: { 'User-Agent': UA, Accept: 'text/html' }, signal: AbortSignal.timeout(20000), redirect: 'follow' });
+  if (!res.ok) return null;
+  const html = await res.text();
+  for (const m of html.matchAll(/(?:href|src)=["'](https?:\/\/[^"'#\s]+)["']/gi)) {
+    const d = detectBoard(m[1].replace(/&amp;/g, '&'));
+    if (d) return { ...d, from: m[1] };
+  }
+  return null;
+}
+
 async function main() {
   const { values: v, positionals } = parseArgs({
     allowPositionals: true,
@@ -35,8 +47,12 @@ async function main() {
   });
   const url = positionals[0];
   if (!url) { console.error('usage: node add-company.mjs <careers-url> [--name "Acme"] [--file companies.json]'); process.exit(1); }
-  const d = detectBoard(url);
-  if (!d) { console.error('error: unsupported or unrecognised careers URL. Supported: Greenhouse, Ashby, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join.'); process.exit(1); }
+  let d = detectBoard(url);
+  if (!d && /^https?:\/\//.test(url)) {
+    d = await findAtsLink(url).catch(() => null);
+    if (d) console.error(`found a ${d.ats} board linked from that page: ${d.from}`);
+  }
+  if (!d) { console.error('error: unsupported or unrecognised careers URL (a company homepage works if it links to its job board). Supported: Greenhouse, Ashby, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join.'); process.exit(1); }
   const jobs = await adapterFor(d.ats)(d);
   if (jobs === null) { console.error(`error: no ${d.ats} board named "${d.board}" answered. Check the URL.`); process.exit(1); }
 

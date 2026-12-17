@@ -6,7 +6,9 @@ import { test } from 'node:test';
 import { toHtml, toMarkdown, writeDigest } from './lib/digest.mjs';
 import { resolveOnBoards } from './lib/resolve.mjs';
 import { applyState, isSkipped, loadSeen, loadSkipUrls, saveSeen } from './lib/state.mjs';
+import { findAtsLink } from './add-company.mjs';
 import { checkUrl, verifyJobs } from './lib/verify.mjs';
+import { adapterFor } from './sources/ats.mjs';
 
 const tmp = () => mkdtempSync(path.join(os.tmpdir(), 'js-test-'));
 const job = (o = {}) => ({ id: 'arbeitnow:a', title: 'Growth Manager', company: 'Acme', location: 'Berlin', url: 'https://www.arbeitnow.com/jobs/a', source: 'arbeitnow', posted: '2026-12-10T00:00:00Z', ...o });
@@ -73,5 +75,30 @@ test('resolve: board rows get final_url when the title matches on the employer b
     assert.equal(jobs[1].final_url, null);
     assert.equal(jobs[2].match, 'ats-mode');
     assert.deepEqual(stats, { already_direct: 1, matched_on_board: 1, unresolved: 1 });
+  } finally { globalThis.fetch = realFetch; }
+});
+
+test('skip-urls also matches the other places a job is listed', () => {
+  const f = path.join(tmp(), 'tracked.txt');
+  writeFileSync(f, 'https://jobs.lever.co/acme/123\n');
+  const skip = loadSkipUrls(f);
+  assert.equal(isSkipped(job({ also_on: 'arbeitnow: https://www.arbeitnow.com/jobs/a ; ats:lever: https://jobs.lever.co/acme/123/' }), skip), true);
+  assert.equal(isSkipped(job({ final_url: 'https://jobs.lever.co/acme/123' }), skip), true);
+});
+
+test('company homepage: finds the ATS link in the page', async () => {
+  const page = async () => new Response('<a href="/jobs">Jobs</a><a href="https://boards.greenhouse.io/acme">Careers</a><a href="https://example.com">x</a>', { status: 200 });
+  assert.deepEqual(await findAtsLink('https://acme.test', page), { ats: 'greenhouse', board: 'acme', from: 'https://boards.greenhouse.io/acme' });
+  assert.equal(await findAtsLink('https://acme.test', async () => new Response('<p>nothing</p>', { status: 200 })), null);
+});
+
+test('join: hitting the page limit is flagged', async () => {
+  const realFetch = globalThis.fetch;
+  let n = 0;
+  globalThis.fetch = async () => new Response(`<script type="application/ld+json">{"@type":"Organization"}</script><a href="https://join.com/companies/acme/${++n}-job"><span>Job ${n}</span></a>`, { status: 200 });
+  try {
+    const jobs = await adapterFor('join')({ board: 'acme', maxPages: 2 });
+    assert.equal(jobs.length, 2);
+    assert.equal(jobs.truncated, true);
   } finally { globalThis.fetch = realFetch; }
 });

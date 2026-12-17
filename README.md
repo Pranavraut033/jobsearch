@@ -4,7 +4,7 @@ Search job postings from reputable sources and find each job's final posting pag
 
 | Rank | Source | Notes |
 |---|---|---|
-| 1 | **Employers' own boards**: Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join | Direct links. Bundled employer lists (Berlin, and Germany-wide discoveries); add your own with one command. Workday is not supported. |
+| 1 | **Employers' own boards**: Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join | Direct links. Bundled list of about 350 Berlin employers; add your own with one command, or discover more. Workday is not supported. |
 | 2 | **Arbeitnow** | German job board, free public API. |
 | 3 | **Remotive** | Remote jobs, free public API (cached; about 4 calls a day). Its public feed is a small sample (about 12 jobs) and ignores search, so `--q` is applied locally. |
 | 4 | eurojobs.ai | Optional secondary aggregator (`--source eurojobs`), via the [Lightpanda](https://github.com/lightpanda-io/browser) headless browser or its API. |
@@ -60,7 +60,8 @@ More employers:
 
 ```bash
 node skills/jobsearch/scripts/find-boards.mjs --only join,teamtailor          # boards for listed employers without one
-node skills/jobsearch/scripts/discover-companies.mjs --from arbeitnow --location munich --file ./companies.munich.json
+node skills/jobsearch/scripts/discover-companies.mjs --from arbeitnow --location munich --limit 50 --file ./companies.munich.json
+node skills/jobsearch/scripts/verify-open.mjs --in out/jobs-....json                     # open check on a saved results file
 ```
 
 Tests: `node --test skills/jobsearch/scripts/*.test.mjs`
@@ -73,7 +74,7 @@ Filters (`--q`, `--location`, `--country`, `--type`, `--since`, `--remote`) run 
 - Link back to Arbeitnow, Remotive and eurojobs.ai wherever you republish their listings. Remotive asks that its jobs are not passed on to other job sites.
 - eurojobs.ai's robots.txt disallows `?page=`, `?sort=`, `?since=`, `/apply/` and more; the scripts never request them.
 - Lightpanda is AGPL-3.0 and is not bundled.
-- `skills/jobsearch/data/companies.*.json` list employers (Berlin: collected from the eurojobs.ai public API on 2026-12-17; others: discovered from Arbeitnow), with board names checked against each ATS. Board names are guesses from company names, so check a link before relying on it.
+- `skills/jobsearch/data/companies.*.json` list employers (Berlin: collected from the eurojobs.ai public API on 2026-12-17; more can be discovered from Arbeitnow with `discover-companies.mjs`, which is slow and not bundled), with board names checked against each ATS. Board names are guesses from company names, so check a link before relying on it.
 - Listings go stale. Confirm a job is still open before applying.
 
 ## License

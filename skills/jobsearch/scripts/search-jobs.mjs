@@ -201,6 +201,7 @@ if (v.resolve && unique.length) {
   try { companies = loadCompanies(v.companies); } catch (e) { warnings.push(`--resolve: ${e.message}`); }
   console.error('[resolve] matching job-board rows against employer boards');
   resolveStats = await resolveOnBoards(unique, companies, { noCache: v['no-cache'] });
+  if (skipUrls) { const n = unique.length; unique = unique.filter((j) => !isSkipped(j, skipUrls)); dropped.skip_urls += n - unique.length; } // employer links found just now
 }
 let verifyCounts = null;
 if (v.verify && unique.length) {

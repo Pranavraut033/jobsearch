@@ -41,4 +41,5 @@ export function loadSkipUrls(file) {
   const text = readFileSync(file, 'utf8');
   return new Set([...text.matchAll(/https?:\/\/[^\s"',;<>)\]]+/g)].map((m) => normUrl(m[0])));
 }
-export const isSkipped = (j, skip) => skip.has(normUrl(j.url)) || Boolean(j.final_url && skip.has(normUrl(j.final_url)));
+// A job is skipped when its link, its employer link (final_url) or any link it is also listed under is in the file.
+export const isSkipped = (j, skip) => [j.url, j.final_url, ...String(j.also_on ?? '').match(/https?:\/\/[^\s;]+/g) ?? []].some((u) => u && skip.has(normUrl(u)));
