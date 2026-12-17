@@ -50,3 +50,12 @@ Filters (`--q`, `--location`, `--country`, `--type`, `--since`, `--remote`) run 
 
 ## License
 MIT. See [LICENSE](LICENSE). Not affiliated with any job board or ATS vendor.
+
+## Language check (`--my-german`)
+
+```bash
+node skills/jobsearch/scripts/search-jobs.mjs --q "social media" --location berlin --my-german B1
+```
+
+Reads each posting's text and adds `language_fit`, `german_need`, `german_level`, `other_languages`, `posting_language` and `language_evidence` columns, sorted with the best fits first. Labels: `fits` (nothing asked, a bonus, or a level at or below yours), `stretch` (one CEFR step above), `no` (two or more above), `check` (the ad does not say: German-language ad, "German and English", no text, another language needed). Nothing is hidden unless you add `--language-fit fits,stretch,check`. It is a text heuristic: confirm on the posting. Costs extra requests: Greenhouse and Workable boards send full text, SmartRecruiters needs one request per surviving job.
+

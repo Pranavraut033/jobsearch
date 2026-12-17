@@ -14,9 +14,10 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { applyFilters, dedupe, SINCE_DAYS, today, writeOutputs } from './lib/common.mjs';
+import { applyFilters, cacheGet, cacheSet, dedupe, FIELDS, LANG_FIELDS, SINCE_DAYS, sleep, today, writeOutputs } from './lib/common.mjs';
+import { analyzeLanguage, CEFR, FIT_ORDER, languageFit } from './lib/language.mjs';
 import { fetchArbeitnow } from './sources/arbeitnow.mjs';
-import { SUPPORTED } from './sources/ats.mjs';
+import { SUPPORTED, smartrecruitersDescription } from './sources/ats.mjs';
 import { fetchEmployers } from './sources/employers.mjs';
 import { fetchEurojobs } from './sources/eurojobs.mjs';
 import { fetchRemotive } from './sources/remotive.mjs';
@@ -49,6 +50,13 @@ Sources
   --arbeitnow-pages <n> pages of up to 300 jobs to read (default 5)
   --no-cache            ignore the local cache (Remotive allows ~4 calls a day: use sparingly)
 
+Language (labels every job, never hides one unless you ask with --language-fit)
+  --my-german <A1..C2>  your German level. Reads each posting's text and adds columns:
+                        language_fit = fits | stretch | check | no, german_need, german_level, other_languages,
+                        posting_language, language_evidence. Sorted fits first. Costs extra requests
+                        (Greenhouse/Workable boards send full text, SmartRecruiters one request per job).
+  --language-fit <list> keep only these labels, e.g. fits,stretch,check  (check = the ad does not say, so it is kept)
+
 eurojobs only
   --eurojobs-mode <browser|api>   browser = Lightpanda, first 50 results. api = more, 1 request / 15 s
   --english --visa --salary --relocation --role <r> --level <l> --skill <s>
@@ -68,6 +76,7 @@ const { values: v } = parseArgs({
     'arbeitnow-pages': { type: 'string', default: '5' }, 'no-cache': { type: 'boolean' },
     'eurojobs-mode': { type: 'string' }, english: { type: 'boolean' }, visa: { type: 'boolean' }, salary: { type: 'boolean' },
     relocation: { type: 'boolean' }, role: { type: 'string' }, level: { type: 'string' }, skill: { type: 'string', multiple: true },
+    'my-german': { type: 'string' }, 'language-fit': { type: 'string' },
     lightpanda: { type: 'string' }, port: { type: 'string', default: '9222' }, delay: { type: 'string', default: '15' },
     out: { type: 'string', default: path.join(process.cwd(), 'out') },
     help: { type: 'boolean', short: 'h' },
@@ -86,9 +95,15 @@ const eurojobsOnly = ['english', 'visa', 'salary', 'relocation', 'role', 'level'
 if (v.skill?.length) eurojobsOnly.push('skill');
 if (eurojobsOnly.length && !chosen.includes('eurojobs')) die(`--${eurojobsOnly.join(', --')} only works with --source eurojobs`);
 
+const myGerman = v['my-german']?.toUpperCase();
+if (v['my-german'] && !CEFR.includes(myGerman)) die(`--my-german must be one of ${CEFR.join(', ')}`);
+const fitKeep = v['language-fit']?.split(',').map((x) => x.trim().toLowerCase()).filter(Boolean);
+if (fitKeep && !myGerman) die('--language-fit needs --my-german');
+if (fitKeep?.some((f) => !(f in FIT_ORDER))) die(`--language-fit labels: ${Object.keys(FIT_ORDER).join(', ')}`);
+
 const base = { q: v.q, location: v.location, country: v.country, remote: v.remote, type: v.type, since: v.since };
 const RUN = {
-  ats: () => fetchEmployers({ companies: v.companies, atsOnly: v['ats-only'], atsDelayMs: Number.parseFloat(v['ats-delay']) * 1000 }),
+  ats: () => fetchEmployers({ withDesc: Boolean(myGerman), companies: v.companies, atsOnly: v['ats-only'], atsDelayMs: Number.parseFloat(v['ats-delay']) * 1000 }),
   arbeitnow: () => fetchArbeitnow({ arbeitnowPages: v['arbeitnow-pages'], sinceDays: SINCE_DAYS[v.since], noCache: v['no-cache'] }),
   remotive: () => fetchRemotive({ q: v.q, noCache: v['no-cache'] }),
   eurojobs: () => fetchEurojobs({
@@ -117,7 +132,31 @@ for (const s of chosen) {
 }
 if (failures.length === chosen.length) die(`every source failed:\n  ${failures.join('\n  ')}`);
 
-const unique = dedupe(all).sort((a, b) => (Date.parse(b.posted) || 0) - (Date.parse(a.posted) || 0)).slice(0, limit);
+let unique = dedupe(all).sort((a, b) => (Date.parse(b.posted) || 0) - (Date.parse(a.posted) || 0));
+let fitCounts = null;
+if (myGerman) {
+  // SmartRecruiters lists carry no text: fetch it only for jobs that survived every filter.
+  const need = unique.filter((j) => !j._desc && j.source === 'ats:smartrecruiters');
+  if (need.length) console.error(`[language] reading ${need.length} SmartRecruiters postings one by one`);
+  for (const j of need) {
+    const [, board, pid] = j.id.split(':');
+    const name = `sr-desc-${board}-${pid}`;
+    try {
+      j._desc = cacheGet(name, 24 * 3600 * 1000) ?? null;
+      if (!j._desc) { j._desc = await smartrecruitersDescription(board, pid); if (j._desc) cacheSet(name, j._desc); await sleep(400); }
+    } catch (e) { warnings.push(`${j.company}: no text (${e.message})`); }
+  }
+  fitCounts = { fits: 0, stretch: 0, check: 0, no: 0 };
+  for (const j of unique) {
+    const a = analyzeLanguage(j._desc);
+    Object.assign(j, { german_need: a.german_need, german_level: a.german_level, other_languages: a.other_languages.join(', ') || null, posting_language: a.posting_language, language_evidence: a.evidence });
+    j.language_fit = languageFit(a, myGerman);
+    fitCounts[j.language_fit] += 1;
+  }
+  if (fitKeep) unique = unique.filter((j) => fitKeep.includes(j.language_fit));
+  unique.sort((a, b) => FIT_ORDER[a.language_fit] - FIT_ORDER[b.language_fit] || (Date.parse(b.posted) || 0) - (Date.parse(a.posted) || 0));
+}
+unique = unique.slice(0, limit);
 if (warnings.length) console.error(`[warn] ${warnings.length} issues, e.g.:\n  ${warnings.slice(0, 5).join('\n  ')}`);
 if (!unique.length) { console.log('0 jobs match this search (nothing written). Try fewer filters or more sources.'); process.exit(0); }
 
@@ -128,12 +167,14 @@ const meta = {
   attribution: chosen.filter((s) => ATTRIBUTION[s]).map((s) => ATTRIBUTION[s]),
   kept_with_unknown: unknownTotal,
   count: unique.length,
+  ...(myGerman ? { my_german: myGerman, language_fit_counts_before_limit: fitCounts, language_fit_filter: fitKeep ?? null, language_note: 'fits = nothing asked, a bonus, or a level at or below yours; stretch = one CEFR step above; no = two or more steps above; check = the ad does not say (German-language ad, "German and English", no text, another language needed). Read the posting to confirm.' } : {}),
   note: 'Listings may have closed since checked_at. Confirm each job is still open before applying.',
 };
-const out = writeOutputs(v.out, chosen.join('+'), meta, unique);
+const out = writeOutputs(v.out, chosen.join('+'), meta, unique, myGerman ? [...FIELDS, ...LANG_FIELDS] : FIELDS);
 const bySrc = Object.entries(unique.reduce((a, j) => ({ ...a, [j.source.split(':')[0]]: (a[j.source.split(':')[0]] ?? 0) + 1 }), {})).map(([k, n]) => `${k} ${n}`).join(', ');
 console.log(`${unique.length} jobs (${bySrc})`);
 console.log(`${out}.json\n${out}.csv`);
+if (fitCounts) console.log(`German ${myGerman}: fits ${fitCounts.fits}, stretch ${fitCounts.stretch}, check ${fitCounts.check} (ad does not say), no ${fitCounts.no}${fitKeep ? `; kept only ${fitKeep.join(',')}` : '; nothing hidden'}`);
 if (unknownTotal.country || unknownTotal.type || unknownTotal.posted) console.log(`kept despite unknown data: country ${unknownTotal.country}, type ${unknownTotal.type}, date ${unknownTotal.posted} (rows with empty cells)`);
 if (failures.length) console.log(`sources that failed: ${failures.join(' | ')}`);
 for (const a of meta.attribution) console.log(`Source: ${a}`);

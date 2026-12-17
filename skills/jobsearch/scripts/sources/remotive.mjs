@@ -24,6 +24,7 @@ export const mapRemotive = (j) => makeJob({
   _loc: j.candidate_required_location ?? '',
   _text: `${j.title ?? ''} ${j.category ?? ''}`,
   remote: true,
+  _desc: j.description ?? null,
 });
 
 export async function fetchRemotive(o) {

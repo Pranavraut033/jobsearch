@@ -26,7 +26,7 @@ export async function fetchEmployers(o) {
   const failed = [];
   for (const [i, b] of boards.entries()) {
     try {
-      const list = await adapterFor(b.ats)(b);
+      const list = await adapterFor(b.ats)({ ...b, withDesc: o.withDesc });
       if (list === null) failed.push(`${b.name} (${b.ats}/${b.board}): board not found`);
       else {
         for (const j of list) {
@@ -45,6 +45,7 @@ export async function fetchEmployers(o) {
             source: `ats:${b.ats}`,
             _loc: j._loc,
             remote: j.remote,
+            ...(j._desc ? { _desc: j._desc } : {}),
           }));
         }
       }

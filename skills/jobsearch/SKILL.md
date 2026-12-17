@@ -51,3 +51,8 @@ Results from Arbeitnow, Remotive and eurojobs link to those sites. To reach the 
 - Filter only on what the user asked for. Report the link, the date checked (`checked_at`) and whether the page was confirmed open.
 - Do not apply, create accounts, sign in or contact anyone; the user does that.
 - Keep source terms: link back to Arbeitnow, Remotive and eurojobs.ai when listing their jobs; do not pass Remotive jobs on to other job sites; never request eurojobs `/apply/`, `/out/`, `/tailor/` or `?page=` URLs.
+
+## Language fit
+
+If the user's German is limited, add `--my-german <A1..C2>`: every job gets `language_fit` (fits / stretch / check / no) plus the sentence it is based on, sorted best first. Never hide jobs unasked: `check` means the ad does not say (often a German-language ad), so keep those and tell the user. `--language-fit fits,stretch,check` filters only when the user asks.
+

@@ -25,6 +25,7 @@ export const mapArbeitnow = (j) => {
     _loc: [j.location, String(j.slug ?? '').replace(/-/g, ' ')].filter(Boolean).join(' | '),
     _text: `${j.title ?? ''} ${tags.join(' ')}`,
     remote: Boolean(j.remote),
+    _desc: j.description ?? null,
   });
 };
 

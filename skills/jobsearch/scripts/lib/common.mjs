@@ -13,6 +13,8 @@ export const FIELDS = [
   'employment_type', 'department', 'salary', 'visa_sponsorship', 'english_speaking', 'posted', 'last_verified_at',
   'url', 'source', 'checked_at', 'also_on',
 ];
+// Added when --my-german is used.
+export const LANG_FIELDS = ['language_fit', 'german_need', 'german_level', 'other_languages', 'posting_language', 'language_evidence'];
 export const makeJob = (p) => ({ ...Object.fromEntries(FIELDS.map((f) => [f, null])), checked_at: today(), ...p });
 
 // Lower number = more authoritative source. Used to pick which duplicate to keep.
@@ -105,12 +107,12 @@ const csvCell = (x) => {
   const s = String(x);
   return /[",\n\r]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
 };
-export function writeOutputs(dir, label, meta, jobs) {
+export function writeOutputs(dir, label, meta, jobs, fields = FIELDS) {
   mkdirSync(dir, { recursive: true });
   const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
   const base = path.join(dir, `jobs-${stamp}-${label}`);
-  const rows = jobs.map((j) => Object.fromEntries(FIELDS.map((f) => [f, j[f] ?? null])));
+  const rows = jobs.map((j) => Object.fromEntries(fields.map((f) => [f, j[f] ?? null])));
   writeFileSync(`${base}.json`, `${JSON.stringify({ meta, jobs: rows }, null, 2)}\n`);
-  writeFileSync(`${base}.csv`, `${[FIELDS.join(','), ...rows.map((r) => FIELDS.map((f) => csvCell(r[f])).join(','))].join('\n')}\n`);
+  writeFileSync(`${base}.csv`, `${[fields.join(','), ...rows.map((r) => fields.map((f) => csvCell(r[f])).join(','))].join('\n')}\n`);
   return base;
 }

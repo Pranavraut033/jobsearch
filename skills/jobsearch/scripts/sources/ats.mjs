@@ -60,11 +60,12 @@ const ADAPTERS = {
       url: j.jobUrl,
       department: j.department ?? j.team ?? null,
       _loc: [j.location, ...(j.secondaryLocations ?? []).map((s) => s.location)].filter(Boolean).join(' | '),
+      _desc: b.withDesc ? (j.descriptionPlain ?? j.descriptionHtml ?? null) : undefined,
     }));
   },
 
   async greenhouse(b) {
-    const res = await get(`https://boards-api.greenhouse.io/v1/boards/${b.board}/jobs`);
+    const res = await get(`https://boards-api.greenhouse.io/v1/boards/${b.board}/jobs${b.withDesc ? '?content=true' : ''}`);
     if (!res) return null;
     return ((await res.json()).jobs ?? []).map((j) => ({
       id: String(j.id),
@@ -78,6 +79,7 @@ const ADAPTERS = {
       url: j.absolute_url,
       department: null,
       _loc: j.location?.name ?? '',
+      _desc: b.withDesc ? (j.content ?? null) : undefined,
     }));
   },
 
@@ -97,6 +99,7 @@ const ADAPTERS = {
       url: j.hostedUrl,
       department: j.categories?.department ?? j.categories?.team ?? null,
       _loc: [j.categories?.location, ...(j.categories?.allLocations ?? [])].filter(Boolean).join(' | '),
+      _desc: b.withDesc ? [j.descriptionPlain, ...(j.lists ?? []).map((l) => `${l.text}\n${l.content}`), j.additionalPlain].filter(Boolean).join('\n') : undefined,
     }));
   },
 
@@ -115,11 +118,12 @@ const ADAPTERS = {
       url: j.careers_url,
       department: j.department ?? null,
       _loc: [j.location, j.city, j.country].filter(Boolean).join(' | '),
+      _desc: b.withDesc ? `${j.description ?? ''}\n${j.requirements ?? ''}` : undefined,
     }));
   },
 
   async workable(b) {
-    const res = await get(`https://apply.workable.com/api/v1/widget/accounts/${b.board}`);
+    const res = await get(`https://apply.workable.com/api/v1/widget/accounts/${b.board}${b.withDesc ? '?details=true' : ''}`);
     if (!res) return null;
     return ((await res.json()).jobs ?? []).map((j) => ({
       id: j.shortcode,
@@ -133,6 +137,7 @@ const ADAPTERS = {
       url: j.url ?? j.shortlink,
       department: j.department ?? null,
       _loc: [j.city, j.state, j.country, ...(j.locations ?? []).map((l) => `${l.city ?? ''} ${l.country ?? ''}`)].filter(Boolean).join(' | '),
+      _desc: b.withDesc ? (j.description ?? null) : undefined,
     }));
   },
 
@@ -185,6 +190,7 @@ const ADAPTERS = {
           url: tag(p, 'applyUrl')?.replace(/\?.*$/, '') ?? null,
           department: tag(p, 'department'),
           _loc: [office, ...extra].filter(Boolean).join(' | '),
+          _desc: b.withDesc ? [...p.matchAll(/<jobDescription>([\s\S]*?)<\/jobDescription>/g)].map(([, d]) => `${tag(d, 'name') ?? ''}\n${tag(d, 'value') ?? ''}`).join('\n') : undefined,
         };
       });
     }
@@ -194,3 +200,11 @@ const ADAPTERS = {
 
 export const SUPPORTED = Object.keys(ADAPTERS);
 export const adapterFor = (atsName) => ADAPTERS[String(atsName ?? '').toLowerCase().replace(/[^a-z]/g, '')];
+
+// SmartRecruiters' list has no text: one request per posting (only used for the jobs that survived every filter).
+export async function smartrecruitersDescription(board, postingId) {
+  const res = await get(`https://api.smartrecruiters.com/v1/companies/${board}/postings/${postingId}`);
+  if (!res) return null;
+  const sections = (await res.json()).jobAd?.sections ?? {};
+  return Object.values(sections).map((x) => `${x.title ?? ''}\n${x.text ?? ''}`).join('\n');
+}
