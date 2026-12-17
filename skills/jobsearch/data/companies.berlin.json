@@ -61,11 +61,12 @@
     {
       "name": "BearingPoint Germany",
       "slug": "bearingpoint-germany",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "bearingpoint",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 22
+      "open_jobs": 13,
+      "eurojobs_berlin_jobs": 22,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Capgemini Invent",
@@ -79,11 +80,12 @@
     {
       "name": "Scalable GmbH",
       "slug": "scalable-gmbh",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "scalablegmbh",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 21
+      "open_jobs": 110,
+      "eurojobs_berlin_jobs": 21,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Doctolib",
@@ -169,11 +171,12 @@
     {
       "name": "Delivery Hero",
       "slug": "delivery-hero",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "deliveryhero",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 13
+      "open_jobs": 792,
+      "eurojobs_berlin_jobs": 13,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "1GLOBAL",
@@ -326,11 +329,12 @@
     {
       "name": "Rockstardevelopers GmbH",
       "slug": "rockstardevelopers-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "rockstardevelopers",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 9
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 9,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Cloover",
@@ -478,11 +482,12 @@
     {
       "name": "IONOS SE",
       "slug": "ionos-se",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "ionos",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 7
+      "open_jobs": 24,
+      "eurojobs_berlin_jobs": 7,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Qorelo",
@@ -496,11 +501,12 @@
     {
       "name": "Scalian Germany AG",
       "slug": "scalian-germany-ag",
-      "ats": "Personio",
-      "board": null,
+      "ats": "personio",
+      "board": "scalian-germany",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 7
+      "open_jobs": 141,
+      "eurojobs_berlin_jobs": 7,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Collaboration Betters The World GmbH",
@@ -614,11 +620,12 @@
     {
       "name": "B-works",
       "slug": "b-works",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "b-works",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 5
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 5,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Hawk",
@@ -641,11 +648,12 @@
     {
       "name": "ai-coustics",
       "slug": "ai-coustics",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "ai-coustics",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 5
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 5,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "SWARCO",
@@ -677,11 +685,12 @@
     {
       "name": "OrderYOYO",
       "slug": "orderyoyo",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "orderyoyo",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 5
+      "open_jobs": 100,
+      "eurojobs_berlin_jobs": 5,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "TYTAN Technologies GmbH",
@@ -845,11 +854,12 @@
     {
       "name": "Accenture",
       "slug": "accenture",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "accenture",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 4
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 4,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Moss",
@@ -1027,11 +1037,12 @@
     {
       "name": "Superchat",
       "slug": "superchat",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "superchat",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 4
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 4,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Rulemapping",
@@ -1046,11 +1057,12 @@
     {
       "name": "Appsfactory",
       "slug": "appsfactory",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "appsfactory",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 4
+      "open_jobs": 21,
+      "eurojobs_berlin_jobs": 4,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "PAIR Finance",
@@ -1131,11 +1143,12 @@
     {
       "name": "RepRisk AG",
       "slug": "reprisk-ag",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "repriskag",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Legartis Technology AG",
@@ -1195,11 +1208,12 @@
     {
       "name": "Windhoff Group",
       "slug": "windhoff-group",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "windhoff-group",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 7,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "JUPUS",
@@ -1268,11 +1282,12 @@
     {
       "name": "New Monday GmbH",
       "slug": "new-monday-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "newmonday",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Limetax",
@@ -1295,11 +1310,12 @@
     {
       "name": "Sandbox Interactive",
       "slug": "sandbox-interactive",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "sandboxinteractive",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Unzer",
@@ -1387,20 +1403,22 @@
     {
       "name": "Truvio",
       "slug": "truvio",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "truvio",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 17,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Aroundhome",
       "slug": "aroundhome",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "aroundhome",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "meteocontrol GmbH",
@@ -1443,29 +1461,32 @@
     {
       "name": "Doodle",
       "slug": "doodle",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "doodle",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "MILES Mobility",
       "slug": "miles-mobility-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "miles-mobility",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "MOTOR Ai",
       "slug": "motor-ai",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "motor-ai",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 3
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 3,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Cortea",
@@ -1747,11 +1768,12 @@
     {
       "name": "Volue",
       "slug": "volue",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "volue",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 19,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "JetBrains",
@@ -1868,20 +1890,22 @@
     {
       "name": "heyData GmbH",
       "slug": "heydata-gmbh",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "heydata",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "ehotel AG",
       "slug": "ehotel-ag",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "ehotel",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Forto",
@@ -1949,11 +1973,12 @@
     {
       "name": "Little Dot Studios Deutschland",
       "slug": "little-dot-studios-deutschland",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "littledotstudios",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Finanzfluss",
@@ -1977,11 +2002,12 @@
     {
       "name": "Acture",
       "slug": "acture",
-      "ats": "Personio",
-      "board": null,
+      "ats": "personio",
+      "board": "acture-germany",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 10,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "JustPlay",
@@ -1995,11 +2021,12 @@
     {
       "name": "Workist GmbH",
       "slug": "workist",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "workist",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "fino data services GmbH",
@@ -2145,11 +2172,12 @@
     {
       "name": "David Kennedy Recruitment",
       "slug": "david-kennedy-recruitment",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "davidkennedyrecruitment",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 100,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Wonderful",
@@ -2200,11 +2228,12 @@
     {
       "name": "SIDES (SimplyDelivery GmbH)",
       "slug": "sides-simplydelivery-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "sides",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "DIGIT4U Business Solutions GmbH",
@@ -2227,11 +2256,12 @@
     {
       "name": "Zattoo",
       "slug": "zattoo",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "zattoo",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "NeuroNation",
@@ -2320,20 +2350,22 @@
     {
       "name": "Bridgemaker GmbH",
       "slug": "bridgemaker-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "bridgemaker",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Taikonauten GmbH",
       "slug": "taikonauten-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "taikonauten",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "vysion consulting gmbh",
@@ -2509,11 +2541,12 @@
     {
       "name": "wealthAPI GmbH",
       "slug": "wealthapi-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "wealthapi",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 2
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 2,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Bitgrip",
@@ -2554,11 +2587,12 @@
     {
       "name": "Cyber Insight GmbH",
       "slug": "cyber-insight-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "cyber-insight",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Nexus Deutschland",
@@ -2599,11 +2633,12 @@
     {
       "name": "xorlab AG",
       "slug": "xorlab-ag",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "xorlab",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Loopario",
@@ -2645,11 +2680,12 @@
     {
       "name": "EWOR GmbH",
       "slug": "ewor-gmbh",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "eworgmbh",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 80,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Motorola Solutions",
@@ -2701,11 +2737,12 @@
     {
       "name": "GETAWAY",
       "slug": "getaway",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "getaway",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "IGES Gruppe",
@@ -2738,11 +2775,12 @@
     {
       "name": "Mendato GmbH",
       "slug": "mendato-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "mendato",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "NFON AG",
@@ -2766,11 +2804,12 @@
     {
       "name": "Seven Senders",
       "slug": "seven-senders",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "sevensenders",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Kong",
@@ -2829,11 +2868,12 @@
     {
       "name": "XU Group",
       "slug": "xu-group",
-      "ats": "Personio",
-      "board": null,
+      "ats": "personio",
+      "board": "xu-de",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Dash0",
@@ -2884,11 +2924,12 @@
     {
       "name": "SD Worx Group",
       "slug": "sd-worx-group",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "sdworxgroup",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 100,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "BARFER'S",
@@ -3078,11 +3119,12 @@
     {
       "name": "Ablefy",
       "slug": "ablefy",
-      "ats": "Breezy",
-      "board": null,
+      "ats": "breezy",
+      "board": "ablefy",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Dr. Ansay Ltd.",
@@ -3142,11 +3184,12 @@
     {
       "name": "KD Pharma",
       "slug": "kd-pharma",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "kd-pharma",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Logistica OS",
@@ -3160,11 +3203,12 @@
     {
       "name": "Crystal Intelligence",
       "slug": "crystal-intelligence",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "crystalintelligence",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 11,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Payrails GmbH",
@@ -3252,20 +3296,22 @@
     {
       "name": "Nextcloud",
       "slug": "nextcloud",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "nextcloud",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 9,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Streem Energy",
       "slug": "streem-energy",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "streemenergy",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Ariadne GmbH",
@@ -3415,11 +3461,12 @@
     {
       "name": "easybill GmbH",
       "slug": "easybill-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "easybill",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Pliant",
@@ -3451,20 +3498,22 @@
     {
       "name": "Next Lotto GmbH",
       "slug": "next-lotto-gmbh",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "nextlottogmbh",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 8,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "CALIMA",
       "slug": "calima",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "calima",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "EcoVadis",
@@ -3569,11 +3618,12 @@
     {
       "name": "Chapter 2",
       "slug": "chapter-2",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "chapter2",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 5,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Navaris",
@@ -3587,11 +3637,12 @@
     {
       "name": "Seqana GmbH",
       "slug": "seqana-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "seqana",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Perk",
@@ -3625,11 +3676,12 @@
     {
       "name": "Maesn",
       "slug": "maesn",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "maesn",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Digital Turbine",
@@ -3661,11 +3713,12 @@
     {
       "name": "Vestlane",
       "slug": "vestlane",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "vestlane",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 4,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Nevis Security",
@@ -3699,11 +3752,12 @@
     {
       "name": "GameDuell",
       "slug": "gameduell",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "gameduell",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Albert Schweitzer Stiftung für unsere Mitwelt",
@@ -3780,11 +3834,12 @@
     {
       "name": "TeamViewer Germany GmbH",
       "slug": "teamviewer-germany-gmbh",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "teamviewer",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 100,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Mondoo",
@@ -3808,20 +3863,22 @@
     {
       "name": "Fusion Consulting",
       "slug": "fusion-consulting",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "fusionconsulting",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 85,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "handly",
       "slug": "handly",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "handly",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 3,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "GIATA",
@@ -3863,20 +3920,22 @@
     {
       "name": "Pasqal",
       "slug": "pasqal",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "pasqal",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 30,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "GLS/NXT",
       "slug": "gls-nxt",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "glsnxt",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "CloudFactory",
@@ -3996,11 +4055,12 @@
     {
       "name": "Securitas",
       "slug": "securitas",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "securitas",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 28,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "AVOW",
@@ -4080,11 +4140,12 @@
     {
       "name": "SalesPlaybook AG",
       "slug": "salesplaybook-ag",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "salesplaybook",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Global Energy Interconnection Research Institute Europe GmbH",
@@ -4163,11 +4224,12 @@
     {
       "name": "Templafy",
       "slug": "templafy",
-      "ats": "Teamtailor",
-      "board": null,
+      "ats": "teamtailor",
+      "board": "templafy",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Stackgini GmbH",
@@ -4226,11 +4288,12 @@
     {
       "name": "Beckers Group",
       "slug": "beckers-group",
-      "ats": "SmartRecruiters",
-      "board": null,
+      "ats": "smartrecruiters",
+      "board": "beckersgroup",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 15,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "soonami.io GmbH",
@@ -4382,11 +4445,12 @@
     {
       "name": "Routine Labs",
       "slug": "routine-labs",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "routinelabs",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Nexus Nova GmbH",
@@ -4458,11 +4522,12 @@
     {
       "name": "XAAS",
       "slug": "xaas",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "xaas",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "intellux consulting GmbH",
@@ -4486,11 +4551,12 @@
     {
       "name": "FastRocket GmbH",
       "slug": "fastrocket-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "fastrocket",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "WorkSimple",
@@ -4505,11 +4571,12 @@
     {
       "name": "brandung GmbH",
       "slug": "brandung",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "brandung",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Perseus Technologies GmbH",
@@ -4543,11 +4610,12 @@
     {
       "name": "Storymachine GmbH",
       "slug": "storymachine-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "storymachine",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 6,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "Alice&Bob.Company",
@@ -4598,11 +4666,12 @@
     {
       "name": "Assecor GmbH",
       "slug": "assecor-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "assecor",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "NetFlows",
@@ -4626,11 +4695,12 @@
     {
       "name": "Make IT fix GmbH",
       "slug": "make-it-fix-gmbh",
-      "ats": "Join",
-      "board": null,
+      "ats": "join",
+      "board": "makeitfix",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 2,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     },
     {
       "name": "knk Gruppe",
@@ -4655,11 +4725,12 @@
     {
       "name": "Rlay",
       "slug": "rlay",
-      "ats": "Breezy",
-      "board": null,
+      "ats": "breezy",
+      "board": "rlay",
       "region": null,
-      "open_jobs": null,
-      "eurojobs_berlin_jobs": 1
+      "open_jobs": 1,
+      "eurojobs_berlin_jobs": 1,
+      "board_checked_at": "2026-12-17"
     }
   ]
 }

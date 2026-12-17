@@ -50,7 +50,8 @@ export function applyFilters(jobs, f) {
     const base = j._text ?? `${j.title ?? ''} ${j.department ?? ''}`;
     const hay = qfold(f.in === 'text' && j._desc ? `${base} ${toPlain(j._desc)}` : base);
     if (!j._skipQ && !include.match(hay)) continue; // _skipQ: source searched the full text server-side
-    if (!exclude.empty && exclude.match(hay)) continue;
+    // --exclude looks at the title only (plus the text with --in text): a department like "Engineering" must not hide a marketing role.
+    if (!exclude.empty && exclude.match(qfold(f.in === 'text' && j._desc ? `${j.title ?? ''} ${toPlain(j._desc)}` : (j.title ?? '')))) continue;
     j.seniority ??= seniorityFromTitle(j.title);
     if (levels) {
       if (j.seniority && !levels.includes(String(j.seniority).toLowerCase().replace(/[- ]/g, '_'))) continue;

@@ -168,30 +168,42 @@ const ADAPTERS = {
     }
   },
 
+  // Teamtailor: the RSS feed holds 100 jobs at a time; `?offset=` gives the next 100 (`?page=` is ignored).
   async teamtailor(b) {
-    const res = await get(`https://${b.board}.teamtailor.com/jobs.rss`, 'application/rss+xml');
-    if (!res) return null;
-    const xml = await res.text();
-    if (!xml.includes('<rss')) return null;
-    return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, p]) => {
-      const link = tag(p, 'link');
-      const places = [...p.matchAll(/<tt:location>([\s\S]*?)<\/tt:location>/g)].map(([, l]) => [tag(l, 'tt:name'), tag(l, 'tt:city'), tag(l, 'tt:country')].filter(Boolean).join(', '));
-      const remote = (tag(p, 'remoteStatus') ?? '').toLowerCase();
-      return {
-        id: link?.match(/\/jobs\/(\d+)/)?.[1] ?? tag(p, 'guid'),
-        title: tag(p, 'title'),
-        location: places[0] ?? null,
-        country: null,
-        work_mode: remote === 'remote' || remote === 'hybrid' ? remote : remote === 'onsite' ? 'onsite' : null,
-        remote: remote === 'remote',
-        employment_type: null,
-        posted: iso(tag(p, 'pubDate')),
-        url: link,
-        department: tag(p, 'tt:department'),
-        _loc: places.join(' | '),
-        _desc: b.withDesc ? tag(p, 'description') : undefined,
-      };
-    });
+    const out = [];
+    const seen = new Set();
+    for (let offset = 0; offset < 1000; offset += 100) {
+      const res = await get(`https://${b.board}.teamtailor.com/jobs.rss${offset ? `?offset=${offset}` : ''}`, 'application/rss+xml');
+      if (!res) return offset === 0 ? null : out;
+      const xml = await res.text();
+      if (!xml.includes('<rss')) return offset === 0 ? null : out;
+      const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)];
+      for (const [, p] of items) {
+        const link = tag(p, 'link');
+        const id = link?.match(/\/jobs\/(\d+)/)?.[1] ?? tag(p, 'guid');
+        if (seen.has(id)) continue;
+        seen.add(id);
+        const places = [...p.matchAll(/<tt:location>([\s\S]*?)<\/tt:location>/g)].map(([, l]) => [tag(l, 'tt:name'), tag(l, 'tt:city'), tag(l, 'tt:country')].filter(Boolean).join(', '));
+        const remote = (tag(p, 'remoteStatus') ?? '').toLowerCase();
+        out.push({
+          id,
+          title: tag(p, 'title'),
+          location: places[0] ?? null,
+          country: null,
+          work_mode: remote === 'remote' || remote === 'hybrid' ? remote : remote === 'onsite' ? 'onsite' : null,
+          remote: remote === 'remote',
+          employment_type: null,
+          posted: iso(tag(p, 'pubDate')),
+          url: link,
+          department: tag(p, 'tt:department'),
+          _loc: places.join(' | '),
+          _desc: b.withDesc ? tag(p, 'description') : undefined,
+        });
+      }
+      if (items.length < 100) break;
+      await new Promise((r) => setTimeout(r, 400));
+    }
+    return out;
   },
 
   async breezy(b) {

@@ -35,6 +35,10 @@ test('applyFilters: exclude, level keeps unknown, text search', () => {
     makeJob({ id: '4', title: 'Product Lead', department: 'Product', _desc: 'You will run influencer campaigns for us every single day of the week.' }),
   ];
   assert.deepEqual(applyFilters(jobs, { q: 'growth', exclude: 'intern' }).kept.map((j) => j.id), ['1', '3']);
+  // exclude reads the title only: department "Engineering" must not hide a marketing role
+  const eng = [makeJob({ id: '5', title: 'Werkstudent Content & Brand', department: 'Engineering' })];
+  assert.equal(applyFilters(eng, { q: 'content', exclude: 'engineer' }).kept.length, 1);
+  assert.equal(applyFilters([makeJob({ id: '6', title: 'Backend Engineer', department: 'Marketing' })], { q: 'backend|marketing', exclude: 'engineer' }).kept.length, 0);
   const lv = applyFilters(jobs, { q: 'growth', level: 'senior' });
   assert.deepEqual(lv.kept.map((j) => j.id), ['1', '3']);
   assert.equal(lv.unknown.level, 1);

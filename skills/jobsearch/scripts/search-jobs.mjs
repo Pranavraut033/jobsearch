@@ -40,7 +40,7 @@ const HELP = `Usage: node search-jobs.mjs [options]
 Search (applied to every source; unknown country/type/date is KEPT)
   --q <query>           title / department / tags. Words = AND, | = OR, "quoted" = whole phrase.
                         e.g. --q "social media|growth marketing|community manager"
-  --exclude <query>     same syntax; drop matches, e.g. --exclude "intern|werkstudent"
+  --exclude <query>     same syntax; drop jobs whose TITLE matches (with --in text: or the text), e.g. --exclude "intern|werkstudent"
   --expand              also match equivalents (EN+DE, data/synonyms.json); prints what it used
   --in <title|text>     where --q looks (default title; text = also the description)
   --level <list>        junior,mid,senior,lead,head,director,vp,c_level,intern,working_student (unknown is kept)
@@ -57,7 +57,8 @@ Sources
   --companies <file>    employer list for ats: a file, a folder of companies.*.json, or a comma list (default: bundled data/)
   --ats-only <list>     e.g. ashby,personio  (supported: ${SUPPORTED.join(', ')})
   --ats-delay <sec>     seconds between boards (default 0.5)
-  --arbeitnow-pages <n> pages of up to 300 jobs to read (default 5)
+  --arbeitnow-pages <n> pages of up to 300 jobs to read (default 5; 40 with --since, which stops once a page is older than the window.
+                        The feed is only roughly newest-first: use 40 to read everything, about 8000 jobs)
   --no-cache            ignore the local cache (Remotive allows ~4 calls a day: use sparingly)
 
 Details (adds columns from the posting text; reads descriptions)
@@ -97,7 +98,7 @@ const { values: v } = parseArgs({
     type: { type: 'string' }, since: { type: 'string' }, limit: { type: 'string' },
     source: { type: 'string' }, companies: { type: 'string', default: path.join(HERE, '..', 'data') },
     'ats-only': { type: 'string' }, 'ats-delay': { type: 'string', default: '0.5' },
-    'arbeitnow-pages': { type: 'string', default: '5' }, 'no-cache': { type: 'boolean' },
+    'arbeitnow-pages': { type: 'string' }, 'no-cache': { type: 'boolean' },
     'eurojobs-mode': { type: 'string' }, english: { type: 'boolean' }, visa: { type: 'boolean' }, salary: { type: 'boolean' },
     relocation: { type: 'boolean' }, role: { type: 'string' }, level: { type: 'string' }, skill: { type: 'string', multiple: true },
     exclude: { type: 'string' }, expand: { type: 'boolean' }, in: { type: 'string' }, summary: { type: 'boolean' },
@@ -143,7 +144,7 @@ if (v.expand && v.q) {
 }
 const RUN = {
   ats: () => fetchEmployers({ withDesc: needText, noCache: v['no-cache'], companies: v.companies, atsOnly: v['ats-only'], atsDelayMs: Number.parseFloat(v['ats-delay']) * 1000 }),
-  arbeitnow: () => fetchArbeitnow({ arbeitnowPages: v['arbeitnow-pages'], sinceDays: SINCE_DAYS[v.since], noCache: v['no-cache'] }),
+  arbeitnow: () => fetchArbeitnow({ arbeitnowPages: v['arbeitnow-pages'] ?? (v.since ? '40' : '5'), sinceDays: SINCE_DAYS[v.since], noCache: v['no-cache'] }),
   remotive: () => fetchRemotive({ q: v.q, noCache: v['no-cache'] }),
   eurojobs: () => fetchEurojobs({
     ...base, limit, mode: v['eurojobs-mode'], english: v.english, visa: v.visa, salary: v.salary, relocation: v.relocation,

@@ -1,17 +1,25 @@
 {
   "name": "jobsearch",
-  "version": "2.0.0",
-  "description": "Search job postings from employers' own public ATS boards (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio), Arbeitnow and Remotive, with eurojobs.ai as an optional secondary source, and find each job's final posting page. No API keys.",
+  "version": "3.0.0",
+  "description": "Search job postings from employers' own public boards (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join), Arbeitnow and Remotive, with eurojobs.ai as an optional secondary source. OR/exclude queries, German-level fit labels, open checks, new-since-last-run, final-page lookup, PDF digest. No API keys.",
   "license": "MIT",
   "keywords": [
-    "jobs",
-    "job-search",
-    "ats",
-    "greenhouse",
-    "lever",
-    "ashby",
-    "personio",
     "arbeitnow",
-    "remotive"
-  ]
+    "ashby",
+    "ats",
+    "breezy",
+    "germany",
+    "greenhouse",
+    "job-search",
+    "jobs",
+    "join",
+    "lever",
+    "personio",
+    "remotive",
+    "teamtailor"
+  ],
+  "author": {
+    "name": "Pranavraut033",
+    "url": "https://github.com/Pranavraut033"
+  }
 }

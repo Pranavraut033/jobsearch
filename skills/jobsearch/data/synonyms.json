@@ -1,25 +1,139 @@
 {
   "note": "Groups of interchangeable search phrases (English and German). Used by --expand. Edit freely.",
   "groups": [
-    ["social media", "social media manager", "social media marketing", "community manager", "community management", "content creator"],
-    ["growth marketing", "growth manager", "growth marketer", "growth lead", "performance marketing", "user acquisition"],
-    ["content marketing", "content manager", "content strategist", "copywriter", "redakteur", "texter"],
-    ["influencer marketing", "creator partnerships", "creator management", "influencer manager"],
-    ["brand manager", "brand marketing", "markenmanager", "brand management"],
-    ["marketing manager", "marketing specialist", "marketing lead", "marketingmanager"],
-    ["lifecycle marketing", "crm manager", "crm marketing", "retention marketing", "email marketing", "marketing automation"],
-    ["seo", "search engine optimization", "sea", "paid search", "online marketing"],
-    ["pr manager", "communications manager", "public relations", "kommunikation", "pressesprecher"],
-    ["product manager", "produktmanager", "product owner"],
-    ["software engineer", "software developer", "softwareentwickler", "backend engineer", "frontend engineer", "fullstack"],
-    ["data scientist", "data analyst", "data engineer", "analytics engineer"],
-    ["designer", "ux designer", "ui designer", "product designer"],
-    ["sales", "account executive", "business development", "vertrieb"],
-    ["customer success", "customer support", "kundenservice", "account manager"],
-    ["recruiter", "talent acquisition", "people operations", "hr manager", "personalreferent"],
-    ["working student", "werkstudent", "werkstudentin"],
-    ["intern", "internship", "praktikum", "praktikant"],
-    ["part time", "teilzeit"],
-    ["project manager", "projektmanager", "projektleiter"]
+    [
+      "social media",
+      "social media manager",
+      "social media marketing",
+      "community manager",
+      "community management",
+      "content creator"
+    ],
+    [
+      "growth marketing",
+      "growth manager",
+      "growth marketer",
+      "growth lead",
+      "performance marketing",
+      "user acquisition"
+    ],
+    [
+      "content marketing",
+      "content manager",
+      "content strategist",
+      "copywriter",
+      "redakteur",
+      "texter"
+    ],
+    [
+      "influencer marketing",
+      "creator partnerships",
+      "creator management",
+      "influencer manager"
+    ],
+    [
+      "brand manager",
+      "brand marketing",
+      "markenmanager",
+      "brand management"
+    ],
+    [
+      "marketing manager",
+      "marketing specialist",
+      "marketing lead",
+      "marketingmanager"
+    ],
+    [
+      "lifecycle marketing",
+      "crm manager",
+      "crm marketing",
+      "retention marketing",
+      "email marketing",
+      "marketing automation"
+    ],
+    [
+      "seo",
+      "search engine optimization",
+      "sea",
+      "paid search",
+      "online marketing"
+    ],
+    [
+      "pr manager",
+      "communications manager",
+      "public relations",
+      "kommunikation",
+      "pressesprecher"
+    ],
+    [
+      "product manager",
+      "produktmanager",
+      "product owner"
+    ],
+    [
+      "software engineer",
+      "software developer",
+      "softwareentwickler",
+      "backend engineer",
+      "frontend engineer",
+      "fullstack"
+    ],
+    [
+      "data scientist",
+      "data analyst",
+      "data engineer",
+      "analytics engineer"
+    ],
+    [
+      "designer",
+      "ux designer",
+      "ui designer",
+      "product designer"
+    ],
+    [
+      "sales",
+      "account executive",
+      "business development",
+      "vertrieb"
+    ],
+    [
+      "customer success",
+      "customer support",
+      "kundenservice",
+      "account manager"
+    ],
+    [
+      "recruiter",
+      "talent acquisition",
+      "people operations",
+      "hr manager",
+      "personalreferent"
+    ],
+    [
+      "working student",
+      "werkstudent",
+      "werkstudentin"
+    ],
+    [
+      "intern",
+      "internship",
+      "praktikum",
+      "praktikant"
+    ],
+    [
+      "part time",
+      "teilzeit"
+    ],
+    [
+      "project manager",
+      "projektmanager",
+      "projektleiter"
+    ],
+    [
+      "gtm",
+      "go-to-market",
+      "go to market",
+      "market entry"
+    ]
   ]
 }

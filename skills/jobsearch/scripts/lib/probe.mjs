@@ -42,7 +42,7 @@ export async function tryBoard(ats, slug, { delayMs = 500 } = {}) {
 }
 
 // Try the given ATS list (default: all, by popularity) for each slug variant. First hit wins.
-export async function findBoard(name, { atsList = POPULARITY, delayMs = 500, slugs = slugVariants(name) } = {}) {
+export async function findBoard(name, { atsList = POPULARITY, delayMs = 500, maxSlugs = 6, slugs = slugVariants(name).slice(0, maxSlugs) } = {}) {
   for (const ats of atsList) {
     for (const slug of slugs) {
       const hit = await tryBoard(ats, slug, { delayMs });

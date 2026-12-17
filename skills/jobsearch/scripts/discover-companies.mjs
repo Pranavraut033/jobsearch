@@ -2,7 +2,7 @@
 // Discover employers (and their public job boards) from companies that currently advertise on Arbeitnow.
 //   node discover-companies.mjs [--location munich] [--pages 10] [--file ../data/companies.de.json] [--limit 100]
 // For each company name not yet in any data/companies.*.json it tries name-based board slugs on every supported
-// ATS (most common first) and stops at the first board that answers. Polite: ~1 request per 0.7 s.
+// ATS (most common first) and stops at the first board that answers. Polite: about 2 requests per second at most; a company with no board costs up to ~20 s.
 // Matches are guesses by name; `open_jobs` is stored so a wrong match can be spotted. Resumable: rerun it and it
 // skips companies already tried (stored as `tried` entries with no board).
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -20,7 +20,7 @@ const { values: v } = parseArgs({ options: {
   from: { type: 'string', default: 'arbeitnow' },
   location: { type: 'string' }, pages: { type: 'string', default: '10' },
   file: { type: 'string', default: path.join(DATA, 'companies.de.json') },
-  limit: { type: 'string' }, delay: { type: 'string', default: '0.7' },
+  limit: { type: 'string' }, delay: { type: 'string', default: '0.5' }, slugs: { type: 'string', default: '4' },
 } });
 if (v.from !== 'arbeitnow') { console.error('error: only --from arbeitnow is supported'); process.exit(1); }
 
@@ -40,7 +40,7 @@ console.error(`[discover] ${jobs.length} Arbeitnow jobs, ${counts.size} companie
 
 let found = 0;
 for (const [i, name] of names.entries()) {
-  const hit = await findBoard(name, { delayMs: Number(v.delay) * 1000 });
+  const hit = await findBoard(name, { delayMs: Number(v.delay) * 1000, maxSlugs: Number(v.slugs) });
   const entry = { name, slug: null, ats: hit?.ats ?? null, board: hit?.board ?? null, region: null, open_jobs: hit?.open_jobs ?? null, arbeitnow_jobs: counts.get(name), board_checked_at: new Date().toISOString().slice(0, 10) };
   out.companies.push(entry);
   if (hit) { found += 1; console.error(`  + ${name}: ${hit.ats}/${hit.board} (${hit.open_jobs} jobs)`); }
