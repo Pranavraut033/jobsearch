@@ -1,11 +1,13 @@
 {
-  "name": "eurojobs-plugin",
-  "owner": { "name": "Pranavraut033" },
+  "name": "jobsearch",
+  "owner": {
+    "name": "Pranavraut033"
+  },
   "plugins": [
     {
-      "name": "eurojobs",
+      "name": "jobsearch",
       "source": "./",
-      "description": "Fetch IT jobs from eurojobs.ai and employers' public ATS boards (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio), and find each job's final posting page. No API keys."
+      "description": "Search jobs from employers' own public ATS boards, Arbeitnow and Remotive (eurojobs.ai optional), and find each job's final posting page. No API keys."
     }
   ]
 }

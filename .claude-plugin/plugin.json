@@ -1,7 +1,17 @@
 {
-  "name": "eurojobs",
-  "version": "1.0.0",
-  "description": "Fetch IT job postings from eurojobs.ai (Lightpanda headless browser or its public API) and from employers' own public ATS boards, then find each job's final posting page. No API keys needed.",
+  "name": "jobsearch",
+  "version": "2.0.0",
+  "description": "Search job postings from employers' own public ATS boards (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio), Arbeitnow and Remotive, with eurojobs.ai as an optional secondary source, and find each job's final posting page. No API keys.",
   "license": "MIT",
-  "keywords": ["jobs", "job-search", "lightpanda", "ats", "greenhouse", "lever", "ashby", "personio"]
+  "keywords": [
+    "jobs",
+    "job-search",
+    "ats",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "personio",
+    "arbeitnow",
+    "remotive"
+  ]
 }

@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Find the final posting page (the employer's own page or its ATS) for jobs found on eurojobs.ai.
+// Find the final posting page (the employer's own page or its ATS) for jobs found on a job board.
 // No API keys: the script does what it can offline, and the agent's own web search does the rest.
 //
 //   Step 1  (this script)   board match: if the employer has a verified board in companies.json,
-//                           read that board and match the job by the id at the end of the eurojobs
-//                           slug, else by identical title. Writes <in>-resolved.json/.csv plus
+//                           read that board and match the job by the id at the end of the posting URL
+//                           (when it has one), else by identical title. Writes <in>-resolved.json/.csv plus
 //                           <in>-todo.json listing the jobs still unresolved with suggested queries.
 //   Step 2  (the agent)     searches the web for each todo job (see SKILL.md), writes found.json:
 //                           [{ "id": "...", "final_url": "https://..." }]
@@ -20,7 +20,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { adapterFor } from './ats.mjs';
+import { adapterFor } from './sources/ats.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 
@@ -51,7 +51,7 @@ export function classifyUrl(url, company) {
 
 // ---------- board match ----------
 const lastSeg = (u) => String(u ?? '').split(/[?#]/)[0].replace(/\/+$/, '').split('/').pop().toLowerCase();
-const slugTail = (u) => (String(u ?? '').match(/-([0-9a-z]{4,})$/i)?.[1] ?? '').toLowerCase();
+const slugTail = (u) => (String(u ?? '').match(/-([0-9a-z]{4,})$/i)?.[1] ?? '').toLowerCase().replace(/^(?!.*\d).*$/, ''); // must contain a digit (an id, not a city)
 const normTitle = (t) => titleTokens(t).join(' ');
 
 export function matchOnBoard(job, boardJobs) {
@@ -132,9 +132,12 @@ async function main() {
 
   // ---- board-match mode ----
   const boardsBySlug = new Map();
+  const nameKey = (n) => companyTokens(n).join(' ');
   if (existsSync(v.companies)) {
     for (const c of JSON.parse(readFileSync(v.companies, 'utf8')).companies) {
-      if (c.board && adapterFor(c.ats)) boardsBySlug.set(c.slug ?? c.name, c);
+      if (!c.board || !adapterFor(c.ats)) continue;
+      if (c.slug) boardsBySlug.set(c.slug, c);
+      if (nameKey(c.name)) boardsBySlug.set(`name:${nameKey(c.name)}`, c);
     }
   } else console.error(`[resolve] ${v.companies} not found: board matching skipped.`);
   const boardCache = new Map();
@@ -149,7 +152,7 @@ async function main() {
       stats.already_direct += 1;
       continue;
     }
-    const b = boardsBySlug.get(job.company_slug ?? job.company);
+    const b = (job.company_slug && boardsBySlug.get(job.company_slug)) || boardsBySlug.get(`name:${nameKey(job.company)}`);
     if (b) {
       const k = `${b.ats}:${b.board}`;
       if (!boardCache.has(k)) {

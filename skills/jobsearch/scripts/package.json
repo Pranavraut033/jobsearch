@@ -1,0 +1,11 @@
+{
+  "name": "jobsearch-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Job search scripts: employer ATS boards, Arbeitnow, Remotive, optional eurojobs.ai via Lightpanda",
+  "dependencies": {},
+  "optionalDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
