@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Add one employer to a companies file from a careers-page URL on a supported ATS.
 //   node add-company.mjs https://job-boards.greenhouse.io/acme --name "Acme GmbH" [--file companies.json]
-// Supported URL shapes: Greenhouse, Ashby, Lever (US/EU), Recruitee, Workable, SmartRecruiters, Personio.
+// Supported URL shapes: Greenhouse, Ashby, Lever (US/EU), Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -22,6 +22,9 @@ export function detectBoard(input) {
   if ((m = host.match(/^([a-z0-9-]+)\.recruitee\.com$/))) return { ats: 'recruitee', board: m[1] };
   if (host === 'apply.workable.com' && first) return { ats: 'workable', board: first };
   if (/^(jobs|careers)\.smartrecruiters\.com$/.test(host) && first) return { ats: 'smartrecruiters', board: first };
+  if ((m = host.match(/^([a-z0-9-]+)\.teamtailor\.com$/))) return { ats: 'teamtailor', board: m[1] };
+  if ((m = host.match(/^([a-z0-9-]+)\.breezy\.hr$/))) return { ats: 'breezy', board: m[1] };
+  if (host === 'join.com' && first === 'companies' && u.pathname.split('/').filter(Boolean)[1]) return { ats: 'join', board: u.pathname.split('/').filter(Boolean)[1] };
   return null;
 }
 
@@ -33,7 +36,7 @@ async function main() {
   const url = positionals[0];
   if (!url) { console.error('usage: node add-company.mjs <careers-url> [--name "Acme"] [--file companies.json]'); process.exit(1); }
   const d = detectBoard(url);
-  if (!d) { console.error('error: unsupported or unrecognised careers URL. Supported: Greenhouse, Ashby, Lever, Recruitee, Workable, SmartRecruiters, Personio.'); process.exit(1); }
+  if (!d) { console.error('error: unsupported or unrecognised careers URL. Supported: Greenhouse, Ashby, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join.'); process.exit(1); }
   const jobs = await adapterFor(d.ats)(d);
   if (jobs === null) { console.error(`error: no ${d.ats} board named "${d.board}" answered. Check the URL.`); process.exit(1); }
 

@@ -1,26 +1,30 @@
 // Adds text-derived columns to jobs that survived every filter: language fit, summary, work-permit signals, years asked.
 // Everything here only LABELS jobs.
-import { smartrecruitersDescription } from '../sources/ats.mjs';
+import { jsonLdPosting, smartrecruitersDescription } from '../sources/ats.mjs';
 import { cacheGet, cacheSet, sleep } from './common.mjs';
 import { analyzeLanguage, languageFit } from './language.mjs';
 import { visaSignals } from './signals.mjs';
 import { yearsRequired } from './seniority.mjs';
 import { summarize } from './summary.mjs';
 
-// SmartRecruiters' list has no text: one request per posting, cached for a day, only for surviving jobs.
+// Some boards list jobs without text: SmartRecruiters, Join, Breezy. One request per posting, cached for a day,
+// only for jobs that survived every filter. Join also gives the posting date, which its list lacks.
 export async function loadMissingDescriptions(jobs, warnings = []) {
-  const need = jobs.filter((j) => !j._desc && j.source === 'ats:smartrecruiters');
-  if (need.length) console.error(`[text] reading ${need.length} SmartRecruiters postings one by one`);
+  const need = jobs.filter((j) => !j._desc && ['ats:smartrecruiters', 'ats:join', 'ats:breezy'].includes(j.source));
+  if (need.length) console.error(`[text] reading ${need.length} postings one by one (${[...new Set(need.map((j) => j.source.slice(4)))].join(', ')})`);
   for (const j of need) {
     const [, board, pid] = j.id.split(':');
-    const name = `sr-desc-${board}-${pid}`;
+    const name = `desc-${j.source.slice(4)}-${board}-${pid}`;
     try {
-      j._desc = cacheGet(name, 24 * 3600 * 1000) ?? null;
-      if (!j._desc) {
-        j._desc = await smartrecruitersDescription(board, pid);
-        if (j._desc) cacheSet(name, j._desc);
+      let hit = cacheGet(name, 24 * 3600 * 1000);
+      if (!hit) {
+        hit = j.source === 'ats:smartrecruiters' ? { text: await smartrecruitersDescription(board, pid) } : await jsonLdPosting(j.url);
+        if (hit?.text) cacheSet(name, hit);
         await sleep(400);
       }
+      j._desc = hit?.text ?? null;
+      if (hit?.posted && !j.posted) j.posted = hit.posted;
+      if (hit?.employment_type && !j.employment_type) j.employment_type = hit.employment_type;
     } catch (e) { warnings.push(`${j.company}: no text (${e.message})`); }
   }
 }

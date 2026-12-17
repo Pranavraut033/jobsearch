@@ -50,7 +50,7 @@ Search (applied to every source; unknown country/type/date is KEPT)
 Sources
   --source <list>       comma list of: ${Object.keys(SOURCES).join(', ')}
                         default: ats,arbeitnow  (+ remotive with --remote). eurojobs is secondary: opt-in.
-  --companies <file>    employer list for ats (default: data/companies.berlin.json)
+  --companies <file>    employer list for ats: a file, a folder of companies.*.json, or a comma list (default: bundled data/)
   --ats-only <list>     e.g. ashby,personio  (supported: ${SUPPORTED.join(', ')})
   --ats-delay <sec>     seconds between boards (default 0.5)
   --arbeitnow-pages <n> pages of up to 300 jobs to read (default 5)
@@ -80,7 +80,7 @@ const { values: v } = parseArgs({
   options: {
     q: { type: 'string' }, location: { type: 'string' }, country: { type: 'string' }, remote: { type: 'boolean' },
     type: { type: 'string' }, since: { type: 'string' }, limit: { type: 'string' },
-    source: { type: 'string' }, companies: { type: 'string', default: path.join(HERE, '..', 'data', 'companies.berlin.json') },
+    source: { type: 'string' }, companies: { type: 'string', default: path.join(HERE, '..', 'data') },
     'ats-only': { type: 'string' }, 'ats-delay': { type: 'string', default: '0.5' },
     'arbeitnow-pages': { type: 'string', default: '5' }, 'no-cache': { type: 'boolean' },
     'eurojobs-mode': { type: 'string' }, english: { type: 'boolean' }, visa: { type: 'boolean' }, salary: { type: 'boolean' },
@@ -119,7 +119,7 @@ if (v.expand && v.q) {
   console.error(`[query] with --expand: ${compileQuery(v.q, { expand: true }).terms.join(' | ')}`);
 }
 const RUN = {
-  ats: () => fetchEmployers({ withDesc: needText, companies: v.companies, atsOnly: v['ats-only'], atsDelayMs: Number.parseFloat(v['ats-delay']) * 1000 }),
+  ats: () => fetchEmployers({ withDesc: needText, noCache: v['no-cache'], companies: v.companies, atsOnly: v['ats-only'], atsDelayMs: Number.parseFloat(v['ats-delay']) * 1000 }),
   arbeitnow: () => fetchArbeitnow({ arbeitnowPages: v['arbeitnow-pages'], sinceDays: SINCE_DAYS[v.since], noCache: v['no-cache'] }),
   remotive: () => fetchRemotive({ q: v.q, noCache: v['no-cache'] }),
   eurojobs: () => fetchEurojobs({

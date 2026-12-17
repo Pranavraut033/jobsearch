@@ -1,4 +1,4 @@
-// Public job-board adapters (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio). Each adapter fetches ONE company's board and returns raw-ish jobs:
+// Public job-board adapters (Ashby, Greenhouse, Lever, Recruitee, Workable, SmartRecruiters, Personio, Teamtailor, Breezy, Join). Each adapter fetches ONE company's board and returns raw-ish jobs:
 //   { id, title, location, country, work_mode, employment_type, posted, url, remote, department, _loc }
 // `_loc` is every location string we know of (used for filtering, never written out).
 // Only public, keyless, documented-or-widely-used JSON/XML endpoints are used. No apply endpoints.
@@ -168,6 +168,92 @@ const ADAPTERS = {
     }
   },
 
+  async teamtailor(b) {
+    const res = await get(`https://${b.board}.teamtailor.com/jobs.rss`, 'application/rss+xml');
+    if (!res) return null;
+    const xml = await res.text();
+    if (!xml.includes('<rss')) return null;
+    return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, p]) => {
+      const link = tag(p, 'link');
+      const places = [...p.matchAll(/<tt:location>([\s\S]*?)<\/tt:location>/g)].map(([, l]) => [tag(l, 'tt:name'), tag(l, 'tt:city'), tag(l, 'tt:country')].filter(Boolean).join(', '));
+      const remote = (tag(p, 'remoteStatus') ?? '').toLowerCase();
+      return {
+        id: link?.match(/\/jobs\/(\d+)/)?.[1] ?? tag(p, 'guid'),
+        title: tag(p, 'title'),
+        location: places[0] ?? null,
+        country: null,
+        work_mode: remote === 'remote' || remote === 'hybrid' ? remote : remote === 'onsite' ? 'onsite' : null,
+        remote: remote === 'remote',
+        employment_type: null,
+        posted: iso(tag(p, 'pubDate')),
+        url: link,
+        department: tag(p, 'tt:department'),
+        _loc: places.join(' | '),
+        _desc: b.withDesc ? tag(p, 'description') : undefined,
+      };
+    });
+  },
+
+  async breezy(b) {
+    const res = await get(`https://${b.board}.breezy.hr/json`);
+    if (!res) return null;
+    const body = await res.json();
+    if (!Array.isArray(body)) return null;
+    return body.map((j) => {
+      const l = j.location ?? {};
+      const where = [l.city, l.country?.name].filter(Boolean).join(', ');
+      return {
+        id: String(j.id),
+        title: j.name,
+        location: where || null,
+        country: l.country?.id ?? null,
+        work_mode: l.remote_details?.value === 'hybrid' ? 'hybrid' : l.is_remote ? 'remote' : null,
+        remote: l.remote_details?.value === 'fully_remote' || /^remote/i.test(l.remote_details?.value ?? ''),
+        employment_type: normType(j.type?.name, j.type?.id),
+        posted: iso(j.published_date),
+        url: j.url,
+        department: j.department ?? null,
+        _loc: [where, l.name].filter(Boolean).join(' | '),
+        _desc: b.withDesc && j.description ? j.description : undefined,
+      };
+    });
+  },
+
+  // Join.com: no job API. The public company page lists jobs 5 per page (robots.txt allows it); a job's page carries schema.org JobPosting data.
+  async join(b) {
+    const out = [];
+    const seen = new Set();
+    for (let page = 1; page <= (b.maxPages ?? 8); page += 1) {
+      const res = await get(`https://join.com/companies/${b.board}${page > 1 ? `?page=${page}` : ''}`, 'text/html');
+      if (!res) return page === 1 ? null : out;
+      const html = await res.text();
+      if (page === 1 && !html.includes('"@type":"Organization"') && !/"@type": ?"Organization"/.test(html)) return null; // not a company page
+      let added = 0;
+      for (const m of html.matchAll(/<a [^>]*href="(https:\/\/join\.com\/companies\/[^"/]+\/(\d+)-[^"]*)"[^>]*>([\s\S]*?)<\/a>/g)) {
+        if (seen.has(m[2])) continue;
+        seen.add(m[2]);
+        added += 1;
+        const texts = [...m[3].matchAll(/>([^<>]+)</g)].map((t) => unxml(t[1]).trim()).filter(Boolean);
+        out.push({
+          id: m[2],
+          title: texts[0] ?? null,
+          location: texts[1] ?? null,
+          country: null,
+          work_mode: mode(texts.join(' ')),
+          remote: /remote/i.test(texts.join(' ')),
+          employment_type: normType(texts[2]),
+          posted: null, // only on the job's own page
+          url: m[1],
+          department: texts[3] ?? null,
+          _loc: texts[1] ?? '',
+        });
+      }
+      if (!added) break;
+      await new Promise((r) => setTimeout(r, 500));
+    }
+    return out;
+  },
+
   async personio(b) {
     const hosts = b.host ? [b.host] : [`${b.board}.jobs.personio.de`, `${b.board}.jobs.personio.com`];
     for (const h of hosts) {
@@ -207,4 +293,18 @@ export async function smartrecruitersDescription(board, postingId) {
   if (!res) return null;
   const sections = (await res.json()).jobAd?.sections ?? {};
   return Object.values(sections).map((x) => `${x.title ?? ''}\n${x.text ?? ''}`).join('\n');
+}
+
+// Join and Breezy: a job's own page has the posting text and date as schema.org JobPosting JSON-LD.
+export async function jsonLdPosting(url) {
+  const res = await get(url, 'text/html');
+  if (!res) return null;
+  const html = await res.text();
+  for (const m of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+    try {
+      const d = JSON.parse(m[1]);
+      if (d['@type'] === 'JobPosting') return { text: `${d.title ?? ''}\n${d.description ?? ''}`, posted: iso(d.datePosted), employment_type: normType(d.employmentType) };
+    } catch { /* next block */ }
+  }
+  return null;
 }
